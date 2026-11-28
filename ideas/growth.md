@@ -82,6 +82,7 @@ Engine: Chatterbox **Turbo** on the office PC / relay since 2026-11-28 (≈4.5×
 - Check the Whisper QA report: any line with similarity < 0.86 or a misread name is re-voiced before rendering.
 
 ## This channel
+- MEASURED 2026-11-29 on your latest long video: not measured this round, but the same pipeline family as SWORN/COLD WARRANT — apply every point of the MEASURED section (1440p master, frozen picture ≤ 10%, picture in frame 0, sound through sound_design.py).
 - VARIETY FIX (audit 2026-11-28): DVIDS Capitol stock dv346026 is in 17 episodes (99 s in 019, 189 s in 021); 021 showed the same 5-second window 61 times in 84 cuts because episode.py uses a round-robin _POOL of 4 clips × 4 fixed starts (019: hand-written EXTRA table) — delete that pattern; stock Washington/Capitol/F-22 footage ≤ 20 s per episode, fill gaps with hearing footage via the relay or document zooms; 020 reused 4 B-52 clips from 009. Thumbnails: all 5 recent = pipeline/thumb_bold.cjs layout → rotate (thumb_bold / thumbkit solo / versus / number panel). Music: pipeline/finish.py + sound.py synth D-minor drone → tools/cinema library. 4 of the last 6 longs were Epstein — vary topics.
 - YouTube distribution is near zero (median 3 views) — owner will decide about a new channel; keep TikTok running.
 
