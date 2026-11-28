@@ -1,4 +1,4 @@
-# Ideas for today — 2026-11-28
+# Ideas for today — 2026-11-29
 
 Written automatically by the analytics dashboard. Verdict: Shorts про Epstein files растут: zvpJfxoyN0k — 325 (hot 108), NVjbnFMmw2U — 285 (hot 95). Но у канала 2 подписчика, а long набирают 0–4: свежий PXyXx2IcSmc — 0.
 
