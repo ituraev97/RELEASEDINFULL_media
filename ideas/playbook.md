@@ -3,26 +3,26 @@
 Written by the analytics dashboard from the best competitor and own videos (hooks, titles, thumbnails, retention). Follow it unless it conflicts with this channel's rules.
 
 ## Length
-Материала мало: 3 из 5 конкурентов — локальные новости вне ниши (пожар в Юте, футбол, кибер-брифинг). Наши медианы — 3 просмотра и у Shorts, и у long, по длине разницы нет (<30 s — 5.5, 30–45 s — 3, >60 s — 4). По нише: сюжет NewsNation на 397 s (1.14M) и Ancient Aliens на 2765 s (820k). Ориентир: Shorts 22–26 s (три лучших — 22/26/23 s), long 15–20 мин по регламенту — данных в пользу другой длины нет.
+Материала мало: медиана наших long — 3 просмотра (631–1021 s), данных по удержанию нет; Shorts 22–26 s набирают до 581 (D5hupozl8Mg). У конкурентов выиграл новостной ролик 5l5sAAzoh18 — 397 s и 1.14M, документалка HISTORY Ntn9WUVS4lA — 2765 s и 838k. Держим long 10–15 мин (правило <10k), Shorts 22–30 s по формату.
 
 ## Pacing
-Как в 397-секундном сюжете NewsNation: завязка → реальный кадр/документ → объяснение эксперта; Shorts — число или вопрос к 2-й секунде, конец к 22–26 s.
+Место и документ на экране в первые 5 s; дальше «что в файле» по страницам (каждый раз новая страница, без повторов); вывод — цитатой из официального текста, никаких догадок за пределами документов (legal_review).
 
 ## Hooks (first 10 s)
-- Официальная версия → документ говорит другое. Пример: "Officially, it was just a NATO drill. The CIA's own historian wrote it made more of an impression on the White House than on the Kremlin."
-- Цифра голосования холодным стартом. Пример: "On November 18th, the House passed it 427 to one."
-- Место + вопрос без ответа (HISTORY). Пример: "Metropolitan Correctional Center, New York, August 2019. What the Inspector General found that night is in a public report."
+- Сначала место (HISTORY: «Luxor, Egypt. Here along the east bank of the Nile…», «The Giza Plateau, Egypt.»). Пример: "Goldsboro, North Carolina. January 1961. Two hydrogen bombs fall into a farm field."
+- Вопрос самого участника из документа (наш D5hupozl8Mg, 581: Рейган — «Do you suppose they really believe that?»). Пример: "'Do you think Soviet leaders really fear us?' Reagan asked his ambassador in Moscow. The National Security Archive published what came next."
+- Объект + «вот что говорят документы» (NewsNation, 1.14M: НЛО-«медуза» над Аляской и объяснение экспертов). Пример: "July 1952. Radar at Washington National Airport tracks objects over the capital. Here's what the Air Force files say they were."
 
 ## Title formulas
-- What [Org] Could Not Find in the [Files] — пример: "What CBS Could Not Find in the Epstein Files"
-- [Object]? [Officials] Have an Explanation for [Event] (NewsNation, 1.14M) — пример: "Silent Black Triangle? What the Federal Report Says About It"
-- [N] to [N]: The [X] Vote — пример: "427 to 1: The Epstein Files Vote". Заголовок не начинается с даты/кода/FILE (правило канала).
+- [Объект-сенсация]? [Кто] Have an Explanation — "Tentacled UFO? Experts have explanation for bizarre Alaskan sight" (1.14M). Пример: "Radar Saw UFOs Over Washington? The Air Force Files Have an Answer"
+- [Счёт голосования]: [Тема] — "427 to 1: The Epstein Files Vote" (377)
+- What [Кто] Could Not Find in [Файлы] — "What CBS Could Not Find in the Epstein Files" (284); вариант с числом: "What's Actually Inside the Epstein Files? 119 Pages Were Black"
 
 ## Thumbnails
-- Круглое увеличение аномалии или строки документа в белом кольце на одной стороне кадра, на другой — реальный ведущий/официальное лицо из публичных записей (NewsNation). Никаких AI-лиц.
-- Жирный белый sans капслоком в 3 строки поверх реального кадра + маленький тег локации в углу (KUTV).
-- Светящийся контур вокруг ключевого объекта на коллаже (HISTORY), а не нейтральный общий план: у нас Капитолий повторяется на нескольких Shorts.
+- Новостной макет: реальный кадр события на весь экран + 3 строки огромного белого гротеска капсом снизу, маленький тег места в чёрной плашке («ST. GEORGE, UTAH», tLP5cwXjamw; «EXPERT BREAKS DOWN REPORTED AIR FORCE BREACH» поверх реального F-35 — lyMPcFsN2A0).
+- Улика в белом круге-«лупе»: реальный кадр объекта увеличен в круге, слева — живое лицо говорящего (5l5sAAzoh18, 1.14M). У нас в круге — строка документа или кадр NARA/CIA, лицо — только реальное архивное фото того, о ком видео.
+- Гигантские цифры как графика, внутри картинка («BEST OF 2026» с космосом внутри цифр, zBpzBabYDeE) — подходит для «427 TO 1», «119 PAGES».
 
 ## Avoid
-- Один и тот же стоковый Капитолий как визуал для разных тем (zvpJfxoyN0k, k0N04sZNkTw).
-- Кадры без изображения — тёмный экран с надписью (NVjbnFMmw2U).
+- Стоковый Капитолий фоном (zvpJfxoyN0k): тот же кадр владелец уже насчитал 61 раз в одном эпизоде. Победители показывают кадр именно этого события.
+- Почти чёрный кадр-карточка без картинки (NVjbnFMmw2U). У победителей насыщенный кадр, текст белый поверх реального изображения.
