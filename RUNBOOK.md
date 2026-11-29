@@ -1,3 +1,8 @@
+> # ⛔ CHANNEL PAUSED — owner 2026-11-29. READ THIS FIRST.
+> The Metricool brand 7743507 ("RELEASED IN FULL") was reconnected by the owner to a DIFFERENT YouTube channel (MEGA PLANS, @megaplans_files) and its TikTok will be used for MEGA PLANS too.
+> **Do NOT create, schedule, update or publish anything in Metricool for this channel.** Do not build new episodes. Each run: write one line to the run report ("RIF paused by owner 2026-11-29, nothing done") and stop.
+> All pending RIF posts (Epstein series part 4, FILE 021, its Shorts and TikToks) were set to DRAFT on 2026-11-29 so they cannot publish to the new channel. Resume only when the owner says so in this file.
+
 # RELEASED IN FULL — production runbook
 
 > **LATEST OWNER DECISIONS — read first, they override older sections below (2026-11-24)**
