@@ -10,11 +10,15 @@ and is still a YouTube Short (≤ 3 min). If the chosen lines run shorter than 6
 --platform youtube (owner rules 2026-11-06, 2026-11-14): YouTube Shorts y1–y3 of 20–30 s from episode.META["yshorts"]
 (same layout; the hook text is on screen from the first frame; CTA "THE FULL FILE IS ON OUR CHANNEL"). Default (TikTok) unchanged.
 
-Layout (TikTok + Shorts safe zones: nothing important below y≈1500 or in the right 130 px):
-  brand stamp + hook at the top · the 16:9 picture over a blurred copy · word-group captions at y 1330 · CTA at y 1450.
+Layout (owner 2026-11-29 "fix the Shorts", qa_gate picture >= 55%; TikTok + Shorts safe zones: nothing important below
+y≈1500 or in the right 130 px): brand stamp + hook in the band above (y 0-380) · the picture FILLS a 1080x1180 window at
+y 380-1560 (tools/cinema/vertical.py: 16:9 centre-cropped, slow push-in; never the 16:9 band over a blurred copy again) ·
+word-group captions over the lower picture at y 1400 (outlined) · CTA at y 1470.
 Sources: default = video_raw.mp4 + overlay.ass + mix.wav + vo/phrases.json (fresh build).
   --from-long = long.mp4 (overlays + mix already in it) + captions_en.srt, for re-cutting an already published episode."""
 import json, os, re, subprocess, sys, importlib.util
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools", "cinema"))
+from vertical import window
 EP = os.path.abspath(sys.argv[1]); OUT = os.path.abspath(sys.argv[2]); os.makedirs(OUT, exist_ok=True)
 FROM_LONG = "--from-long" in sys.argv
 YT = "--platform" in sys.argv and sys.argv[sys.argv.index("--platform") + 1] == "youtube"
@@ -81,23 +85,23 @@ for sh in E.META.get(KEY, []):
     keys = list(TPL); tpl = sh.get("tpl") or keys[E.META.get(KEY, []).index(sh) % len(keys)]
     c1, c3, acc = TPL[tpl]
     hook = sh["hook"].replace("<br>", r"\N"); hook = re.sub(r"\[(.+?)\]", r"{\\1c" + acc + r"}\1{\\1c" + c1 + r"}", hook)
-    ev.append(f"Dialogue: 2,{ts(0)},{ts(D)},Hook,,0,0,0,,{{\\an8\\pos(540,{sh.get('hy', 110)})\\1c{c1}\\3c{c3}\\fs{sh.get('hs', 128)}}}{hook}")
-    ev.append(f"Dialogue: 2,{ts(0)},{ts(D)},Brand,,0,0,0,,{{\\an2\\pos(540,1600)\\bord3\\3c&HC44727&}} {SHORT} ")
+    ev.append(f"Dialogue: 2,{ts(0)},{ts(D)},Hook,,0,0,0,,{{\\an8\\pos(540,{sh.get('hy', 78)})\\1c{c1}\\3c{c3}\\fs{sh.get('hs', 112)}}}{hook}")
+    ev.append(f"Dialogue: 2,{ts(0)},{ts(D)},Brand,,0,0,0,,{{\\an8\\pos(540,14)\\fs38\\bord3\\3c&HC44727&}} {SHORT} ")
     if sh.get("note"):  # 2026-11-22: optional context/caveat line for the whole clip (legal review), just below the 16:9 picture
-        ev.append(f"Dialogue: 2,{ts(0)},{ts(D)},Cap,,0,0,0,,{{\\an5\\pos(540,{sh.get('ny', 1238)})\\fs{sh.get('ns', 30)}\\bord2\\shad0\\1c&HFFFFFF&\\3c&H000000&}}{sh['note']}")
+        ev.append(f"Dialogue: 2,{ts(0)},{ts(D)},Cap,,0,0,0,,{{\\an5\\pos(540,{sh.get('ny', 1300)})\\fs{sh.get('ns', 30)}\\bord2\\shad0\\1c&HFFFFFF&\\3c&H000000&}}{sh['note']}")
     for (ca, cb, txt) in CAP:
         if cb <= t0 or ca >= t1: continue
         words = txt.split(); groups = [" ".join(words[k:k + 3]) for k in range(0, len(words), 3)]
         tot = sum(len(g) for g in groups) or 1; s = ca - t0; spn = cb - ca
         for g in groups:
             e = s + spn * len(g) / tot
-            if 0 <= s < D: ev.append(f"Dialogue: 1,{ts(s)},{ts(min(D, e) - 0.01)},Cap,,0,0,0,,{{\\an5\\pos(530,1330)\\fscx94\\fscy94\\t(0,80,\\fscx100\\fscy100)}}{g.upper()}")
+            if 0 <= s < D: ev.append(f"Dialogue: 1,{ts(s)},{ts(min(D, e) - 0.01)},Cap,,0,0,0,,{{\\an5\\pos(530,1400)\\fscx94\\fscy94\\t(0,80,\\fscx100\\fscy100)}}{g.upper()}")
             s = e
-    ev.append(f"Dialogue: 3,{ts(D - 3.0)},{ts(D)},CTA,,0,0,0,,{{\\an5\\pos(530,1450)\\fad(200,0)}}{CTA}")
+    ev.append(f"Dialogue: 3,{ts(D - 3.0)},{ts(D)},CTA,,0,0,0,,{{\\an5\\pos(530,1490)\\fad(200,0)}}{CTA}")
     ass = f"{OUT}/{sh['id']}.ass"; open(ass, "w", encoding="utf-8").write(HEAD + "\n".join(ev) + "\n")
     burn = "" if FROM_LONG else f"ass={EP}/overlay.ass,"
-    vf = (f"[0:v]setpts=PTS+{t0:.3f}/TB,{burn}setpts=PTS-STARTPTS,split[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,gblur=sigma=28,eq=brightness=-0.10:saturation=1.1[bg];"
-          f"[b]scale=1080:-2:flags=lanczos[fg];[bg][fg]overlay=0:(H-h)/2-60,ass={ass},fade=t=out:st={D - 0.45:.2f}:d=0.45[v]")
+    vf = (f"[0:v]setpts=PTS+{t0:.3f}/TB,{burn}setpts=PTS-STARTPTS[src];" + window("[src]", "[base]", D) +
+          f";[base]ass={ass},fade=t=out:st={D - 0.45:.2f}:d=0.45[v]")
     vin = f"{EP}/long.mp4" if FROM_LONG else f"{EP}/video_raw.mp4"
     ain = ["-ss", f"{t0:.3f}", "-t", f"{D:.3f}", "-i", f"{EP}/long.mp4" if FROM_LONG else f"{EP}/mix.wav"]
     out = f"{OUT}/{sh['id']}.mp4"
