@@ -1,4 +1,4 @@
-# Ideas for today — 2026-11-29
+# Ideas for today — 2026-11-30
 
 Written automatically by the analytics dashboard. Verdict: Медиана канала — 3 просмотра, но Shorts по горячим документам взлетают: D5hupozl8Mg — 518 за 4,5 ч (hot 174,7), zvpJfxoyN0k — 377. Long — 0–4.
 
