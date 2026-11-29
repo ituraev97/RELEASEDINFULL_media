@@ -1,45 +1,42 @@
 # Ideas for today — 2026-11-29
 
-Written automatically by the analytics dashboard. Verdict: Shorts про Epstein files растут: zvpJfxoyN0k — 325 (hot 108), NVjbnFMmw2U — 285 (hot 95). Но у канала 2 подписчика, а long набирают 0–4: свежий PXyXx2IcSmc — 0.
+Written automatically by the analytics dashboard. Verdict: Медиана канала — 3 просмотра, но Shorts по горячим документам взлетают: D5hupozl8Mg — 518 за 4,5 ч (hot 174,7), zvpJfxoyN0k — 377. Long — 0–4.
 
-## 20261128-releasedinfull-2 · P1 · short
-**What the Epstein Files Law Actually Requires the DOJ to Release #Shorts**
+## 20261128-releasedinfull-3 · P1 · short
+**Soviet Nuclear Jets Went on Alert During a NATO Drill. What the Declassified Review Says #Shorts**
 
-Why: Продолжение двух лучших Shorts: zvpJfxoyN0k — 325 (hot 108) и NVjbnFMmw2U — 285 (hot 95).
-Evidence: https://youtu.be/zvpJfxoyN0k, https://youtu.be/NVjbnFMmw2U
+Why: Наш Short D5hupozl8Mg на эту тему набрал 518 за 4,5 ч (hot 174,67, vph 52), k0N04sZNkTw — 221 (73,67); надо дожимать, пока тема разгоняется.
+Evidence: https://youtu.be/D5hupozl8Mg, https://youtu.be/k0N04sZNkTw
 
-## 20261128-releasedinfull-2 · P1 · short
-**A Declassified FBI Interview Says the CIA Waterboarded More Than It Admitted #Shorts**
-
-Why: UPI и MLQ.ai от 27.11: рассекреченный протокол интервью FBI указывает, что CIA применяла waterboarding к большему числу задержанных, чем признавала.
-Evidence: —
-
-## 20261128-releasedinfull-3 · P2 · short
-**The Forest Service Released Its Bigfoot Files. Here's What's Inside #Shorts**
-
-Why: Baltimore Sun от 27.11: US Forest Service после FOIA-запроса опубликовала документы о следах «Bigfoot». Официальный релиз с вирусной темой.
-Evidence: —
-
-## 20261128-releasedinfull-1 · P2 · short
+## 20261128-releasedinfull-1 · P1 · short
 **What's Inside the Pentagon's 8th UAP Release? 3 Cases From the Files #Shorts**
 
-Why: UAP-тема в новостях 26–28.11 (Fox, NY Post о хранилище в Неваде), наш Short Eu7QkJ4WTyU про U-2 и «тарелку» — 117 (hot 39).
-Evidence: https://youtu.be/Eu7QkJ4WTyU
+Why: Новость ≤72 ч: Fox News 28.11 — «'Flying saucers,' a 1,650 mph radar track and Skinwalker Ranch troops: 10 wild finds in unsealed UFO files»; Pentagon: 40 файлов и 3 видео. Спрос на «UFO» вырос в 1,23 раза.
+Evidence: https://youtu.be/KM54_TifeOg
 
-## 20261128-releasedinfull-5 · P3 · long
-**Congress Voted 427 to 1 on the Epstein Files. What Has Actually Been Released Since?**
+## 20261128-releasedinfull-4 · P2 · long
+**The Pentagon's New UAP Videos: What the Official Reports Actually Say**
 
-Why: Единственный long недели: тема лучшего Short zvpJfxoyN0k (325, hot 108). Остальные long — 0–4.
-Evidence: https://youtu.be/zvpJfxoyN0k, https://youtu.be/ugj4Eft7zLY
+Why: У KUTV KM54_TifeOg (Skinwalker Ranch и новая UFO-публикация) 303 тыс. и Short i9omdGKInO4 — 291 тыс.; у HISTORY zBpzBabYDeE outlier 14,93 за 6 ч. Сама публикация вышла 26–28.11.
+Evidence: https://youtu.be/KM54_TifeOg, https://youtu.be/i9omdGKInO4, https://youtu.be/zBpzBabYDeE
+
+## 20261129-releasedinfull-4 · P2 · short
+**The Forest Service Released Its Bigfoot Files. Here's What's Inside #Shorts**
+
+Why: Новость ≤72 ч: Baltimore Sun 27.11 — «US Forest Service releases papers about 'Bigfoot' tracks after FOIA request»; у конкурента V R Facts GLbS3uSu8Ic («UFO files, Bigfoot files») 343 тыс.
+Evidence: https://youtu.be/GLbS3uSu8Ic
+
+## 20261128-releasedinfull-2 · P3 · short
+**What the Epstein Files Law Actually Requires the DOJ to Release #Shorts**
+
+Why: Темы Epstein — лучшие Shorts канала: zvpJfxoyN0k — 377 (score 125,67), NVjbnFMmw2U — 284 (94,67); статья Britannica по Epstein Files обновлена 26.11.
+Evidence: https://youtu.be/zvpJfxoyN0k, https://youtu.be/NVjbnFMmw2U
 
 ## What works on this channel now
-- Epstein files в Shorts с числом в заголовке: zvpJfxoyN0k «427 to 1: The Epstein Files Vote» — 325, NVjbnFMmw2U — 285, BIwlJ4nxcGg «255 Pages… All Black» — 91
-- Холодная война со скептическим углом: k0N04sZNkTw «Was the 1983 War Scare Real?» — 209 за 18 ч (hot 69.7)
-- Неожиданный эксперт: Eu7QkJ4WTyU «The Man Who Designed the U-2 Saw a 'Flying Saucer'» — 117
+- D5hupozl8Mg «Reagan's Question: Do They Really Believe It?» (Able Archer) — 518 за 4,5 ч, hot 174,67, vph 52.
+- zvpJfxoyN0k «427 to 1: The Epstein Files Vote» — 377 (125,7); NVjbnFMmw2U «What CBS Could Not Find in the Epstein Files» — 284 (94,7).
+- Паттерн: короткий вопрос-цитата из официального документа плюс громкое имя (Reagan, Epstein, Congress) — 22–26 с.
 
 ## What does not work
-- Все long: PXyXx2IcSmc (Able Archer) — 0, ugj4Eft7zLY (Epstein) — 4, bV_sEVsYObQ — 1. Long-дубли Shorts не находят аудиторию
-- Shorts-вопросы про ночь смерти Epstein: J_qLcKBblx8 — 4, oYsPI3FOH_c — 1. Тема перегрета, а заголовок-вопрос без цифры не тянет
-
-## Fix
-Снизить long до 1 в неделю (PXyXx2IcSmc — 0, ugj4Eft7zLY — 4), освободившееся время — на 2 Shorts в день по свежим официальным релизам.
+- Long: PXyXx2IcSmc (Able Archer 83) — 0, ugj4Eft7zLY (Epstein) — 4, bV_sEVsYObQ (U-2) — 1.
+- Старые темы без новостного повода: Berlin Tunnel (GIQSibX8bLA — 1, xUQ_8KmcVWo — 0), контрактор и хранилище (dRSFl-nTV0E — 2).
