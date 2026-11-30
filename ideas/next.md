@@ -1,42 +1,41 @@
 # Ideas for today — 2026-11-30
 
-Written automatically by the analytics dashboard. Verdict: Медиана канала — 3 просмотра, но Shorts по горячим документам взлетают: D5hupozl8Mg — 518 за 4,5 ч (hot 174,7), zvpJfxoyN0k — 377. Long — 0–4.
+Written automatically by the analytics dashboard. Verdict: Канал на паузе по решению владельца с 29.11, загрузок нет с 28.11 21:30, хотя D5hupozl8Mg набрал 777 просмотров (hot 259) — самый «горячий» ролик всех каналов; медиана Shorts — 3 просмотра.
 
-## 20261128-releasedinfull-3 · P1 · short
-**Soviet Nuclear Jets Went on Alert During a NATO Drill. What the Declassified Review Says #Shorts**
+## 20261130-releasedinfull-1 · P1 · short
+**The U.S. General Who Chose Not to Respond in 1983. What the Declassified Review Says #Shorts**
 
-Why: Наш Short D5hupozl8Mg на эту тему набрал 518 за 4,5 ч (hot 174,67, vph 52), k0N04sZNkTw — 221 (73,67); надо дожимать, пока тема разгоняется.
+Why: Продолжение лучшей темы: D5hupozl8Mg — hot 259, k0N04sZNkTw — hot 81; в рассекреченном обзоре PFIAB «The Soviet War Scare» — решение генерала Перрутса не повышать готовность.
 Evidence: https://youtu.be/D5hupozl8Mg, https://youtu.be/k0N04sZNkTw
 
 ## 20261128-releasedinfull-1 · P1 · short
-**What's Inside the Pentagon's 8th UAP Release? 3 Cases From the Files #Shorts**
+**3 Military Videos Never Seen Before: What's in the Pentagon's New UAP Release #Shorts**
 
-Why: Новость ≤72 ч: Fox News 28.11 — «'Flying saucers,' a 1,650 mph radar track and Skinwalker Ranch troops: 10 wild finds in unsealed UFO files»; Pentagon: 40 файлов и 3 видео. Спрос на «UFO» вырос в 1,23 раза.
-Evidence: https://youtu.be/KM54_TifeOg
-
-## 20261128-releasedinfull-4 · P2 · long
-**The Pentagon's New UAP Videos: What the Official Reports Actually Say**
-
-Why: У KUTV KM54_TifeOg (Skinwalker Ranch и новая UFO-публикация) 303 тыс. и Short i9omdGKInO4 — 291 тыс.; у HISTORY zBpzBabYDeE outlier 14,93 за 6 ч. Сама публикация вышла 26–28.11.
-Evidence: https://youtu.be/KM54_TifeOg, https://youtu.be/i9omdGKInO4, https://youtu.be/zBpzBabYDeE
+Why: Свежие новости: ABC (9,8 ч) — Пентагон опубликовал рассекреченные UFO-файлы; «40 declassified UFO files and THREE previously unseen military videos» (37,1 ч).
+Evidence: —
 
 ## 20261129-releasedinfull-4 · P2 · short
 **The Forest Service Released Its Bigfoot Files. Here's What's Inside #Shorts**
 
-Why: Новость ≤72 ч: Baltimore Sun 27.11 — «US Forest Service releases papers about 'Bigfoot' tracks after FOIA request»; у конкурента V R Facts GLbS3uSu8Ic («UFO files, Bigfoot files») 343 тыс.
-Evidence: https://youtu.be/GLbS3uSu8Ic
+Why: FOX 32 Z-YoilKpeew «Bigfoot files released by US Forest Service» — 214 725; свежий Shadow Worlds cMt-zjcmQuo (12 ч) на ту же тему.
+Evidence: https://youtu.be/Z-YoilKpeew, https://youtu.be/cMt-zjcmQuo
 
-## 20261128-releasedinfull-2 · P3 · short
+## 20261128-releasedinfull-2 · P2 · short
 **What the Epstein Files Law Actually Requires the DOJ to Release #Shorts**
 
-Why: Темы Epstein — лучшие Shorts канала: zvpJfxoyN0k — 377 (score 125,67), NVjbnFMmw2U — 284 (94,67); статья Britannica по Epstein Files обновлена 26.11.
+Why: Epstein-Shorts с одним числом работают: zvpJfxoyN0k — hot 126, NVjbnFMmw2U — hot 94,7.
 Evidence: https://youtu.be/zvpJfxoyN0k, https://youtu.be/NVjbnFMmw2U
 
+## 20261128-releasedinfull-4 · P3 · long
+**The Pentagon's New UAP Videos: What the Official Reports Actually Say**
+
+Why: Новый релиз (ABC, 9,8 ч); UFO-контент у конкурентов на подъёме: HISTORY zBpzBabYDeE (outlier 24,65).
+Evidence: https://youtu.be/zBpzBabYDeE
+
 ## What works on this channel now
-- D5hupozl8Mg «Reagan's Question: Do They Really Believe It?» (Able Archer) — 518 за 4,5 ч, hot 174,67, vph 52.
-- zvpJfxoyN0k «427 to 1: The Epstein Files Vote» — 377 (125,7); NVjbnFMmw2U «What CBS Could Not Find in the Epstein Files» — 284 (94,7).
-- Паттерн: короткий вопрос-цитата из официального документа плюс громкое имя (Reagan, Epstein, Congress) — 22–26 с.
+- D5hupozl8Mg «Reagan's Question: Do They Really Believe It?» — 777 просмотров, hot 259; k0N04sZNkTw (Able Archer, скептики) — 243, hot 81. Тема военной тревоги 1983 года по рассекреченному обзору.
+- Epstein-Shorts с одним фактом: zvpJfxoyN0k «427 to 1: The Epstein Files Vote» — 379 (hot 126), NVjbnFMmw2U — 284 (hot 94,7).
 
 ## What does not work
-- Long: PXyXx2IcSmc (Able Archer 83) — 0, ugj4Eft7zLY (Epstein) — 4, bV_sEVsYObQ (U-2) — 1.
-- Старые темы без новостного повода: Berlin Tunnel (GIQSibX8bLA — 1, xUQ_8KmcVWo — 0), контрактор и хранилище (dRSFl-nTV0E — 2).
+- Long: PXyXx2IcSmc (Able Archer) — 1, ugj4Eft7zLY (Epstein) — 4, bV_sEVsYObQ — 2: YouTube почти не показывает long канала.
+- Заголовки без числа и цитаты: Z538UsjWN5s — 0, dRSFl-nTV0E — 2.
