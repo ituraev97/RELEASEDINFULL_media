@@ -1,4 +1,4 @@
-# Ideas for today — 2026-12-01
+# Ideas for today — 2026-12-02
 
 Written automatically by the analytics dashboard. Verdict: Канал на паузе с 29.11, но Shorts ещё летят: D5hupozl8Mg (Рейган, Able Archer) — 862 просмотра, hot 246, при медиане Shorts 3,5; long по-прежнему 0–4 просмотра.
 
