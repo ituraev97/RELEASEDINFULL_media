@@ -1,41 +1,45 @@
-# Ideas for today — 2026-11-30
+# Ideas for today — 2026-12-01
 
-Written automatically by the analytics dashboard. Verdict: Канал на паузе по решению владельца с 29.11, загрузок нет с 28.11 21:30, хотя D5hupozl8Mg набрал 777 просмотров (hot 259) — самый «горячий» ролик всех каналов; медиана Shorts — 3 просмотра.
+Written automatically by the analytics dashboard. Verdict: Канал на паузе с 29.11, но Shorts ещё летят: D5hupozl8Mg (Рейган, Able Archer) — 862 просмотра, hot 246, при медиане Shorts 3,5; long по-прежнему 0–4 просмотра.
 
-## 20261130-releasedinfull-1 · P1 · short
-**The U.S. General Who Chose Not to Respond in 1983. What the Declassified Review Says #Shorts**
+## 20261201-releasedinfull-1 · P1 · short
+**What the New House Report Says the CIA Kept From the Warren Commission #Shorts**
 
-Why: Продолжение лучшей темы: D5hupozl8Mg — hot 259, k0N04sZNkTw — hot 81; в рассекреченном обзоре PFIAB «The Soviet War Scare» — решение генерала Перрутса не повышать готовность.
-Evidence: https://youtu.be/D5hupozl8Mg, https://youtu.be/k0N04sZNkTw
-
-## 20261128-releasedinfull-1 · P1 · short
-**3 Military Videos Never Seen Before: What's in the Pentagon's New UAP Release #Shorts**
-
-Why: Свежие новости: ABC (9,8 ч) — Пентагон опубликовал рассекреченные UFO-файлы; «40 declassified UFO files and THREE previously unseen military videos» (37,1 ч).
+Why: Google Trends «JFK files» spike 12,73 (максимум 100 сегодня) + новость CBS 6 ч назад: House panel выпустила отчёт по JFK-файлам и рекомендует Конгрессу осудить CIA.
 Evidence: —
 
-## 20261129-releasedinfull-4 · P2 · short
-**The Forest Service Released Its Bigfoot Files. Here's What's Inside #Shorts**
+## 20261201-releasedinfull-2 · P1 · short
+**A Congressional Task Force Released Its JFK Report. 3 Things It Says #Shorts**
 
-Why: FOX 32 Z-YoilKpeew «Bigfoot files released by US Forest Service» — 214 725; свежий Shadow Worlds cMt-zjcmQuo (12 ч) на ту же тему.
-Evidence: https://youtu.be/Z-YoilKpeew, https://youtu.be/cMt-zjcmQuo
+Why: Новость 8 ч назад (Floridian Press): Federal Secrets Task Force Анны Паулины Луны опубликовала отчёт по убийству JFK; «JFK files» ×12,73.
+Evidence: —
+
+## 20261130-releasedinfull-1 · P2 · short
+**The U.S. General Who Chose Not to Respond in 1983. What the Declassified Review Says #Shorts**
+
+Why: Свой Short-прорыв D5hupozl8Mg (Able Archer, Рейган) — hot 246,29; k0N04sZNkTw — hot 69,43: тема 1983 war scare работает.
+Evidence: https://youtu.be/D5hupozl8Mg, https://youtu.be/k0N04sZNkTw
 
 ## 20261128-releasedinfull-2 · P2 · short
 **What the Epstein Files Law Actually Requires the DOJ to Release #Shorts**
 
-Why: Epstein-Shorts с одним числом работают: zvpJfxoyN0k — hot 126, NVjbnFMmw2U — hot 94,7.
+Why: Свои Shorts-прорывы: zvpJfxoyN0k «427 to 1» — hot 108,29, NVjbnFMmw2U — hot 81,71.
 Evidence: https://youtu.be/zvpJfxoyN0k, https://youtu.be/NVjbnFMmw2U
 
-## 20261128-releasedinfull-4 · P3 · long
-**The Pentagon's New UAP Videos: What the Official Reports Actually Say**
+## 20261128-releasedinfull-1 · P3 · short
+**3 Military Videos Never Seen Before: What's in the Pentagon's New UAP Release #Shorts**
 
-Why: Новый релиз (ABC, 9,8 ч); UFO-контент у конкурентов на подъёме: HISTORY zBpzBabYDeE (outlier 24,65).
-Evidence: https://youtu.be/zBpzBabYDeE
+Why: Конкуренты по UAP-релизу: KUTV 2 Short про Skinwalker Ranch — 300 614, NewsNation «UFO files» — 215 822; новость Fox News 63 ч назад о распечатанных UFO-файлах.
+Evidence: https://youtu.be/i9omdGKInO4, https://youtu.be/3wgQQ7FKdrM
 
 ## What works on this channel now
-- D5hupozl8Mg «Reagan's Question: Do They Really Believe It?» — 777 просмотров, hot 259; k0N04sZNkTw (Able Archer, скептики) — 243, hot 81. Тема военной тревоги 1983 года по рассекреченному обзору.
-- Epstein-Shorts с одним фактом: zvpJfxoyN0k «427 to 1: The Epstein Files Vote» — 379 (hot 126), NVjbnFMmw2U — 284 (hot 94,7).
+- D5hupozl8Mg «Reagan's Question: Do They Really Believe It?» — 862, hot 246,29; k0N04sZNkTw (1983 war scare) — 243, hot 69,43.
+- zvpJfxoyN0k «427 to 1: The Epstein Files Vote» — 379, hot 108,29; NVjbnFMmw2U «What CBS Could Not Find in the Epstein Files» — 286, hot 81,71.
+- Паттерн: 22–26 с, один документ + один вопрос в заголовке.
 
 ## What does not work
-- Long: PXyXx2IcSmc (Able Archer) — 1, ugj4Eft7zLY (Epstein) — 4, bV_sEVsYObQ — 2: YouTube почти не показывает long канала.
-- Заголовки без числа и цитаты: Z538UsjWN5s — 0, dRSFl-nTV0E — 2.
+- Long: PXyXx2IcSmc (Able Archer) — 1, ugj4Eft7zLY (Epstein files) — 4, bV_sEVsYObQ (U-2) — 2: медиана long 2,5.
+- UFO-Shorts без новостного повода: Z538UsjWN5s — 0, dRSFl-nTV0E — 2.
+
+## Fix
+Если владелец возобновит канал — только Shorts (2 в день) по свежим документам; long не делать.
