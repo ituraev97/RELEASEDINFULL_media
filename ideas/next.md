@@ -1,45 +1,45 @@
 # Ideas for today — 2026-12-02
 
-Written automatically by the analytics dashboard. Verdict: Канал на паузе с 29.11, но Shorts ещё летят: D5hupozl8Mg (Рейган, Able Archer) — 862 просмотра, hot 246, при медиане Shorts 3,5; long по-прежнему 0–4 просмотра.
+Written automatically by the analytics dashboard. Verdict: Канал на паузе с 2026-11-29: медиана Shorts 3.5 просмотра, но D5hupozl8Mg (Reagan/Able Archer) собрал 867 просмотров (score 247), Epstein-шорты 286–381; Google Trends «JFK files» ×25.
+
+## 20261202-releasedinfull-1 · P1 · long
+**The JFK Files Report: What a Congressional Task Force Says the CIA Kept From the Warren Commission**
+
+Why: Google Trends «JFK files» ×25 (пик сегодня, 100); новости: «US House committee accuses CIA of concealing data on Oswald», Newsweek «Read New JFK Assassination Report in Full»; конкуренты: Blackfiles 427 237 просм., Best Documentary 421 944.
+Evidence: https://youtu.be/yzABweHPvaE, https://youtu.be/2q0JmRSexQI
 
 ## 20261201-releasedinfull-1 · P1 · short
 **What the New House Report Says the CIA Kept From the Warren Commission #Shorts**
 
-Why: Google Trends «JFK files» spike 12,73 (максимум 100 сегодня) + новость CBS 6 ч назад: House panel выпустила отчёт по JFK-файлам и рекомендует Конгрессу осудить CIA.
+Why: Тот же повод: отчёт Конгресса о CIA/Oswald ≤72 ч, «JFK files» ×25 в Google Trends.
 Evidence: —
 
-## 20261201-releasedinfull-2 · P1 · short
+## 20261201-releasedinfull-2 · P2 · short
 **A Congressional Task Force Released Its JFK Report. 3 Things It Says #Shorts**
 
-Why: Новость 8 ч назад (Floridian Press): Federal Secrets Task Force Анны Паулины Луны опубликовала отчёт по убийству JFK; «JFK files» ×12,73.
-Evidence: —
+Why: Тот же повод; шорты с числом в заголовке дали нашу лучшую отдачу (427 to 1 — 381 просмотр).
+Evidence: https://youtu.be/zvpJfxoyN0k
 
-## 20261130-releasedinfull-1 · P2 · short
+## 20261129-releasedinfull-4 · P2 · short
+**The Forest Service Released Its Bigfoot Files. Here's What's Inside #Shorts**
+
+Why: Новость: Forest Service опубликовал 3 документа о сообщениях про Bigfoot за 62 года; конкуренты CgQqd3O6VD8 217 650 и CVhxBs5U5bQ 74 168 просмотров.
+Evidence: https://youtu.be/CgQqd3O6VD8, https://youtu.be/CVhxBs5U5bQ
+
+## 20261130-releasedinfull-1 · P3 · short
 **The U.S. General Who Chose Not to Respond in 1983. What the Declassified Review Says #Shorts**
 
-Why: Свой Short-прорыв D5hupozl8Mg (Able Archer, Рейган) — hot 246,29; k0N04sZNkTw — hot 69,43: тема 1983 war scare работает.
+Why: Наш лучший ролик D5hupozl8Mg (867 просмотров, score 247.7) и k0N04sZNkTw (243) — Able Archer; продолжение серии.
 Evidence: https://youtu.be/D5hupozl8Mg, https://youtu.be/k0N04sZNkTw
 
-## 20261128-releasedinfull-2 · P2 · short
-**What the Epstein Files Law Actually Requires the DOJ to Release #Shorts**
-
-Why: Свои Shorts-прорывы: zvpJfxoyN0k «427 to 1» — hot 108,29, NVjbnFMmw2U — hot 81,71.
-Evidence: https://youtu.be/zvpJfxoyN0k, https://youtu.be/NVjbnFMmw2U
-
-## 20261128-releasedinfull-1 · P3 · short
-**3 Military Videos Never Seen Before: What's in the Pentagon's New UAP Release #Shorts**
-
-Why: Конкуренты по UAP-релизу: KUTV 2 Short про Skinwalker Ranch — 300 614, NewsNation «UFO files» — 215 822; новость Fox News 63 ч назад о распечатанных UFO-файлах.
-Evidence: https://youtu.be/i9omdGKInO4, https://youtu.be/3wgQQ7FKdrM
-
 ## What works on this channel now
-- D5hupozl8Mg «Reagan's Question: Do They Really Believe It?» — 862, hot 246,29; k0N04sZNkTw (1983 war scare) — 243, hot 69,43.
-- zvpJfxoyN0k «427 to 1: The Epstein Files Vote» — 379, hot 108,29; NVjbnFMmw2U «What CBS Could Not Find in the Epstein Files» — 286, hot 81,71.
-- Паттерн: 22–26 с, один документ + один вопрос в заголовке.
+- D5hupozl8Mg «Reagan's Question: Do They Really Believe It? #Shorts» — 867 просмотров, score 247.7; k0N04sZNkTw «Was the 1983 War Scare Real?» — 243 (69.4).
+- zvpJfxoyN0k «427 to 1: The Epstein Files Vote» — 381 просмотр (108.9); NVjbnFMmw2U «What CBS Could Not Find in the Epstein Files» — 286 (81.7).
+- Паттерн: шорт 22–26 с с одним документным фактом/числом в заголовке (427 to 1, Reagan's Question); лонги PXyXx2IcSmc, ugj4Eft7zLY — 1–4 просмотра.
 
 ## What does not work
-- Long: PXyXx2IcSmc (Able Archer) — 1, ugj4Eft7zLY (Epstein files) — 4, bV_sEVsYObQ (U-2) — 2: медиана long 2,5.
-- UFO-Shorts без новостного повода: Z538UsjWN5s — 0, dRSFl-nTV0E — 2.
+- Лонги: PXyXx2IcSmc «Able Archer 83» — 1, ugj4Eft7zLY «What's Actually Inside the Epstein Files?» — 4, j1VzKSKE6xs — 1: 15–20-минутные ролики ни разу не набрали больше 4 просмотров.
+- Шорты без числа/цитаты: Z538UsjWN5s «His Engine Died on a Texas Road» — 0, dRSFl-nTV0E «A Contractor's Plan: A Vault…» — 2, oYsPI3FOH_c «Jail Cameras» — 1.
 
 ## Fix
-Если владелец возобновит канал — только Shorts (2 в день) по свежим документам; long не делать.
+Не возобновлять лонги: за 15 дней все они набрали 0–4 просмотра; только шорты по документу.
