@@ -3,26 +3,26 @@
 Written by the analytics dashboard from the best competitor and own videos (hooks, titles, thumbnails, retention). Follow it unless it conflicts with this channel's rules.
 
 ## Length
-Материала мало: медиана наших long — 3 просмотра (631–1021 s), данных по удержанию нет; Shorts 22–26 s набирают до 581 (D5hupozl8Mg). У конкурентов выиграл новостной ролик 5l5sAAzoh18 — 397 s и 1.14M, документалка HISTORY Ntn9WUVS4lA — 2765 s и 838k. Держим long 10–15 мин (правило <10k), Shorts 22–30 s по формату.
+Long: 15–20 мин по registry; у конкурентов победители очень длинные (IY7L60bvC7w 3406 s — 2 653 156; 2q0JmRSexQI 5365 s — 426 678), у нас лонгов в топе нет, поэтому длину по данным не подтвердить. Shorts — наш главный рабочий формат: 22 s (D5hupozl8Mg: 867 просм., score 247.71; zvpJfxoyN0k: 386, 110.29) и 26 s (NVjbnFMmw2U, 286); держать 20–26 с.
 
 ## Pacing
-Место и документ на экране в первые 5 s; дальше «что в файле» по страницам (каждый раз новая страница, без повторов); вывод — цитатой из официального текста, никаких догадок за пределами документов (legal_review).
+Short 22 s: вопрос/цифра в первых 2 с → цитата документа → итог одной фразой (без вступлений). Long (BBC): личное признание с первых секунд, затем расшифровка документов.
 
 ## Hooks (first 10 s)
-- Сначала место (HISTORY: «Luxor, Egypt. Here along the east bank of the Nile…», «The Giza Plateau, Egypt.»). Пример: "Goldsboro, North Carolina. January 1961. Two hydrogen bombs fall into a farm field."
-- Вопрос самого участника из документа (наш D5hupozl8Mg, 581: Рейган — «Do you suppose they really believe that?»). Пример: "'Do you think Soviet leaders really fear us?' Reagan asked his ambassador in Moscow. The National Security Archive published what came next."
-- Объект + «вот что говорят документы» (NewsNation, 1.14M: НЛО-«медуза» над Аляской и объяснение экспертов). Пример: "July 1952. Radar at Washington National Airport tracks objects over the capital. Here's what the Air Force files say they were."
+- ЦИФРА-РЕЗУЛЬТАТ + ДАТА (zvpJfxoyN0k): «On November 18th, the House passed it 427 to one.» Пример: «The vote was 427 to 1 — and the one no vote came from…»
+- ВОПРОС ИЗ ДОКУМЕНТА (D5hupozl8Mg): «Journalist Don Oberdorfer reported Reagan asked: "Do you suppose they really believe that?"» Пример: «A CIA study asks one question the Politburo never expected: do they really fear us?»
+- ПЕРВОЕ ЛИЦО ЖЕРТВЫ (BBC IY7L60bvC7w, 2.6M): «For years I was known as a Jane Doe. And for years I was in the dark. Thousands of documents… have been released.» Пример: «My name was on a page the DOJ published. I found out from a stranger.»
 
 ## Title formulas
-- [Объект-сенсация]? [Кто] Have an Explanation — "Tentacled UFO? Experts have explanation for bizarre Alaskan sight" (1.14M). Пример: "Radar Saw UFOs Over Washington? The Air Force Files Have an Answer"
-- [Счёт голосования]: [Тема] — "427 to 1: The Epstein Files Vote" (377)
-- What [Кто] Could Not Find in [Файлы] — "What CBS Could Not Find in the Epstein Files" (284); вариант с числом: "What's Actually Inside the Epstein Files? 119 Pages Were Black"
+- [Число]: [событие по файлам] — «427 to 1: The Epstein Files Vote».
+- Вопрос из документа: «Reagan's Question: Do They Really Believe It?» (#Shorts).
+- Declassified/Exposing + имя: «Declassified: The Second Shooter in the JFK Case» (427k), «Exposing Jeffrey Epstein's Network» (2.65M). Пример: «What CBS Could Not Find in the Epstein Files».
 
 ## Thumbnails
-- Новостной макет: реальный кадр события на весь экран + 3 строки огромного белого гротеска капсом снизу, маленький тег места в чёрной плашке («ST. GEORGE, UTAH», tLP5cwXjamw; «EXPERT BREAKS DOWN REPORTED AIR FORCE BREACH» поверх реального F-35 — lyMPcFsN2A0).
-- Улика в белом круге-«лупе»: реальный кадр объекта увеличен в круге, слева — живое лицо говорящего (5l5sAAzoh18, 1.14M). У нас в круге — строка документа или кадр NARA/CIA, лицо — только реальное архивное фото того, о ком видео.
-- Гигантские цифры как графика, внутри картинка («BEST OF 2026» с космосом внутри цифр, zBpzBabYDeE) — подходит для «427 TO 1», «119 PAGES».
+- Лицо в экстремальном крупном плане, обрезанное по краю кадра, один глаз и слеза; тёмный грейн, лого вещателя и 2-строчная белая засечная подпись «Epstein's Model Trap» (IY7L60bvC7w, 2.65M).
+- Исторический кадр через рамку/проём: чёрные деревянные доски переднего плана, в просвете кортеж на Дили-плаза, без текста (2q0JmRSexQI, 427k) — ощущение «подсмотренного документа».
+- Для Shorts (наш лучший D5hupozl8Mg): белая плашка 2 строки «DO THEY / BELIEVE IT?» — вторая строка красным, под ней архивный портрет. Не больше 4 слов.
 
 ## Avoid
-- Стоковый Капитолий фоном (zvpJfxoyN0k): тот же кадр владелец уже насчитал 61 раз в одном эпизоде. Победители показывают кадр именно этого события.
-- Почти чёрный кадр-карточка без картинки (NVjbnFMmw2U). У победителей насыщенный кадр, текст белый поверх реального изображения.
+- Одна и та же раскладка thumb_bold на всех 5 последних обложках: нужна ротация 4 макетов (registry).
+- Стоковые кадры Капитолия/F-22 и повторные B-52: ≤20 с на выпуск, остальное — слушания и документы (registry).
