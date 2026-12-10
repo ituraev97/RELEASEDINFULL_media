@@ -1,4 +1,4 @@
-# Ideas for today — 2026-12-10
+# Ideas for today — 2026-12-11
 
 Written automatically by the analytics dashboard. Verdict: 2 539 просм. за 28 дней и 3 подписчика; медиана шортсов 3.5 просм., но D5hupozl8Mg «Reagan's Question» набрал 867 просм. (score 247.7), больше лонгов нет с 11-28.
 
