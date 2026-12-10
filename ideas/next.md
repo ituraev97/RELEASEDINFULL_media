@@ -1,44 +1,45 @@
-# Ideas for today — 2026-12-09
+# Ideas for today — 2026-12-10
 
-Written automatically by the analytics dashboard. Verdict: Канал PAUSED (registry), 7 дней без загрузок; лучший Short D5hupozl8Mg «Reagan's Question» — 867 просмотров (score 216 при медиане 4), канал из 3 подписчиков.
+Written automatically by the analytics dashboard. Verdict: 2 539 просм. за 28 дней и 3 подписчика; медиана шортсов 3.5 просм., но D5hupozl8Mg «Reagan's Question» набрал 867 просм. (score 247.7), больше лонгов нет с 11-28.
 
-## 20261201-releasedinfull-1 · P1 · short
-**What the New House Report Says the CIA Kept From the Warren Commission #Shorts**
+## 20261210-releasedinfull-1 · P1 · short
+**AARO Just Got a $4.9 Million Records Platform. What UAP Files Will Go Through It #Shorts**
 
-Why: Google Trends «JFK files» spike 10.66 (пик 2 декабря).
-Evidence: https://youtu.be/D5hupozl8Mg
+Why: Новость ≤72 ч: «DOD buys Casepoint software products to enhance UAP disclosure» (DefenseScoop, 33 ч) и «Casepoint Wins Five-year, $4.9 Million Contract to Equip AARO with FOIA Platform» (10 ч).
+Evidence: https://youtu.be/Eu7QkJ4WTyU
 
-## 20261207-releasedinfull-2 · P1 · short
-**The 1983 War Scare: What a Declassified Intelligence Review Says Moscow Believed #Shorts**
+## 20261210-releasedinfull-2 · P1 · short
+**Reagan's 1983 Diary: What He Wrote After the Able Archer War Scare #Shorts**
 
-Why: Тема 1983 (D5hupozl8Mg «Reagan's Question» — 867; k0N04sZNkTw — 244).
+Why: Лучший шорт канала D5hupozl8Mg «Reagan's Question» (867 просм., score 247.7) и k0N04sZNkTw (score 69.7) — тема Able Archer работает как шорт, а лонг PXyXx2IcSmc набрал 1 просм.
 Evidence: https://youtu.be/D5hupozl8Mg, https://youtu.be/k0N04sZNkTw
 
-## 20261202-releasedinfull-1 · P2 · long
-**The JFK Files Report: What a Congressional Task Force Says the CIA Kept From the Warren Commission**
+## 20261210-releasedinfull-3 · P2 · short
+**After the 427-to-1 Vote: What the Epstein Files Law Says the Justice Department Must Release #Shorts**
 
-Why: JFK files spike 10.66; конкурент Best Documentary 2q0JmRSexQI «Declassified: The Second Shooter in the JFK Case» — 429 786.
-Evidence: https://youtu.be/2q0JmRSexQI
+Why: Вариация лучшего Epstein-шорта zvpJfxoyN0k «427 to 1» (386 просм., score 110.3).
+Evidence: https://youtu.be/zvpJfxoyN0k, https://youtu.be/NVjbnFMmw2U
 
-## 20261204-releasedinfull-3 · P2 · short
-**The Pentagon Released More UFO Files From Several Agencies. What's Actually in Them #Shorts**
+## 20261210-releasedinfull-4 · P2 · short
+**Why Do Federal FOIA Requests Take Years? What the Government's Own Advisors Are Studying #Shorts**
 
-Why: Новость 54 ч: ABC News «Pentagon releases declassified UFO files from various federal agencies»; DOD закупает Casepoint для UAP (9 ч).
-Evidence: https://youtu.be/D5hupozl8Mg
+Why: Новость ≤72 ч: комитет FOIA начал новый срок и займётся отставанием и нехваткой персонала (Federal News Network, 50 ч; ExecutiveGov, 27 ч); тема канала — официальные документы.
+Evidence: —
 
-## 20261207-releasedinfull-5 · P3 · short
-**Epstein Files: 119 Pages Were Black. What the DOJ Said About Why #Shorts**
+## 20261210-releasedinfull-5 · P3 · long
+**The Man Who Designed the U-2 Wrote That He Saw a Flying Saucer. The Records Behind It**
 
-Why: Прежние Epstein-Shorts: zvpJfxoyN0k — 386, NVjbnFMmw2U — 286, BIwlJ4nxcGg «255 Pages All Black» — 96.
-Evidence: https://youtu.be/zvpJfxoyN0k, https://youtu.be/BIwlJ4nxcGg
+Why: Шорт Eu7QkJ4WTyU по U-2 набрал 117 просм. (score 33.4), а 4 из 6 последних лонгов были про Epstein — нужна смена темы.
+Evidence: https://youtu.be/Eu7QkJ4WTyU, https://youtu.be/bV_sEVsYObQ
 
 ## What works on this channel now
-- D5hupozl8Mg «Reagan's Question: Do They Really Believe It?» — 867 просмотров (score 216.75).
-- zvpJfxoyN0k «427 to 1: The Epstein Files Vote» — 386; NVjbnFMmw2U «What CBS Could Not Find in the Epstein Files» — 286.
-- Паттерн: холодная война/Epstein + одна цитата или число из документа.
+- Шорт D5hupozl8Mg «Reagan's Question: Do They Really Believe It?» — 867 просм., score 247.71 (тема Able Archer).
+- Шорты про Epstein files: zvpJfxoyN0k «427 to 1: The Epstein Files Vote» 386 просм. (110.3), NVjbnFMmw2U «What CBS Could Not Find...» 286 (81.7).
+- k0N04sZNkTw «Was the 1983 War Scare Real? The Skeptics' Case» — 244 (69.7); Eu7QkJ4WTyU «U-2 Designer Saw a 'Flying Saucer'» — 117 (33.4).
 
 ## What does not work
-- Z538UsjWN5s, gLXOkL7qDl0 (0 просмотров), лонг rlo6txmRWJI «Silent Black Triangle» (1), PXyXx2IcSmc Able Archer (3): лонги и случаи без цитаты не получают показов.
+- Все лонги — 1–6 просм.: PXyXx2IcSmc (Able Archer) 1, ugj4Eft7zLY (Epstein Files) 6, bV_sEVsYObQ (U-2) 2, j1VzKSKE6xs 1, rlo6txmRWJI 2.
+- Шорты про детали отчётов без имени: J_qLcKBblx8 (4), X_T4eTBITEE (2), oYsPI3FOH_c (1), Z538UsjWN5s (0).
 
 ## Fix
-До возобновления канала ничего не публиковать; при возобновлении начать с Shorts про JFK files.
+Лонги не публиковать, пока канал на паузе; продолжать шортсы только по темам Able Archer / Epstein vote / UAP.
