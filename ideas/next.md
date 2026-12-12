@@ -1,45 +1,43 @@
-# Ideas for today — 2026-12-11
+# Ideas for today — 2026-12-12
 
-Written automatically by the analytics dashboard. Verdict: Канал на паузе: последняя загрузка 11-28, лонги ugj4Eft7zLY (7) и PXyXx2IcSmc (1) почти без просмотров; Shorts D5hupozl8Mg дал 867 просм. (score 247).
+Written automatically by the analytics dashboard. Verdict: Канал на паузе с 2026-11-28 (загрузок нет); последние Shorts: D5hupozl8Mg 867 (score 247,7 при медиане 3,5), остальные 0–386.
 
-## 20261211-releasedinfull-1 · P1 · long
+## 20261212-releasedinfull-1 · P1 · short
+**The Pentagon's Ninth UAP Release: A 'Basketball-Sized' Object Near Navy Jets #Shorts**
+
+Why: Новость 5,5 ч (NewsNation) / 12,6 ч (War.gov — девятая публикация UAP-файлов); запрос «declassified» 1,08×.
+Evidence: —
+
+## 20261212-releasedinfull-2 · P1 · short
+**A Smoke-Like Object Near a National Security Site: What the New UAP File Says #Shorts**
+
+Why: Новость 3–10 ч (CBS, WTOV, KEYE: «smoke-like object near sensitive national security site»).
+Evidence: —
+
+## 20261211-releasedinfull-1 · P2 · long
 **JFK Files: What the Latest National Archives Release Actually Says**
 
-Why: Google Trends «JFK files» spike 4.54×; конкурент Breaking Points «JFK Expert: New FILES…» — 563 758 просм. (≤9 дн.).
-Evidence: https://youtu.be/M7riTxqPE6s, https://youtu.be/2q0JmRSexQI
-
-## 20261210-releasedinfull-1 · P1 · short
-**AARO Just Got a $4.9 Million Records Platform. What UAP Files Will Go Through It #Shorts**
-
-Why: Новость DefenseScoop ≤57 ч: Пентагон закупает Casepoint для раскрытия данных по UAP; Google Trends «UFO» 1.02×.
+Why: Trends: «JFK files» 3,8× (пик 12-02); лонги канала 1–7 просм., канал на паузе — выпускать только при снятии паузы.
 Evidence: —
 
 ## 20261210-releasedinfull-2 · P2 · short
 **Reagan's 1983 Diary: What He Wrote After the Able Archer War Scare #Shorts**
 
-Why: Лучший Short канала D5hupozl8Mg — Рейган/Able Archer, 867 просм. (score 247).
+Why: Аналог D5hupozl8Mg (867 просм., score 247,7) и k0N04sZNkTw (244).
 Evidence: https://youtu.be/D5hupozl8Mg, https://youtu.be/k0N04sZNkTw
 
-## 20261210-releasedinfull-3 · P2 · short
-**After the 427-to-1 Vote: What the Epstein Files Law Says the Justice Department Must Release #Shorts**
+## 20261210-releasedinfull-1 · P3 · short
+**AARO Just Got a $4.9 Million Records Platform. What UAP Files Will Go Through It #Shorts**
 
-Why: Epstein-серия работала: zvpJfxoyN0k (386, score 110), NVjbnFMmw2U (286, 81); gtrends «Epstein files» 1.15×.
-Evidence: https://youtu.be/zvpJfxoyN0k, https://youtu.be/NVjbnFMmw2U
-
-## 20261210-releasedinfull-4 · P3 · short
-**Why Do Federal FOIA Requests Take Years? What the Government's Own Advisors Are Studying #Shorts**
-
-Why: Новость ExecutiveGov ≤51 ч: Консультативный комитет FOIA (2026–2028) обсуждает роль ИИ; тема «почему запросы идут годами».
+Why: Новость 12,7 ч (War.gov: система PURSUE для сообщений об UAP).
 Evidence: —
 
 ## What works on this channel now
-- D5hupozl8Mg «Reagan’s Question: Do They Really Believe It?» — 867 просм., score 247.7 (медиана Shorts 3.5).
-- zvpJfxoyN0k «427 to 1: The Epstein Files Vote» — 386 просм., NVjbnFMmw2U «What CBS Could Not Find in the Epstein Files» — 286.
-- Паттерн: цитата первого лица (президент, Конгресс) + число из официального документа.
+- D5hupozl8Mg «Reagan's Question: Do They Really Believe It?» — 867 просм.; zvpJfxoyN0k «427 to 1: The Epstein Files Vote» 386; NVjbnFMmw2U «What CBS Could Not Find in the Epstein Files» 286.
+- Паттерн: цитата из официального документа + конкретное число/голосование.
 
 ## What does not work
-- Лонги: PXyXx2IcSmc (Able Archer 83, 1 просм.) и ugj4Eft7zLY (Epstein files, 7).
-- Shorts про контракты/вахты: dRSFl-nTV0E (2), Z538UsjWN5s (0), gLXOkL7qDl0 (0).
+- Лонги PXyXx2IcSmc (1), ugj4Eft7zLY (7), bV_sEVsYObQ (3), j1VzKSKE6xs (1) — 1–7 просм.; формат без реальных кадров.
 
 ## Fix
-Не возобновлять лонги, пока не появится сцена с реальными кадрами (по RUNBOOK_NOTES 30–50% невыполнимо); оставить только Shorts с цитатами документов.
+Не возобновлять лонги, пока нет реальных кадров; держать только Shorts с цитатами документов.
