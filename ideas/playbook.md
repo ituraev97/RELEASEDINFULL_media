@@ -3,26 +3,26 @@
 Written by the analytics dashboard from the best competitor and own videos (hooks, titles, thumbnails, retention). Follow it unless it conflicts with this channel's rules.
 
 ## Length
-Long: 15–20 мин по registry; у конкурентов победители очень длинные (IY7L60bvC7w 3406 s — 2 653 156; 2q0JmRSexQI 5365 s — 426 678), у нас лонгов в топе нет, поэтому длину по данным не подтвердить. Shorts — наш главный рабочий формат: 22 s (D5hupozl8Mg: 867 просм., score 247.71; zvpJfxoyN0k: 386, 110.29) и 26 s (NVjbnFMmw2U, 286); держать 20–26 с.
+Канал на паузе (2026-11-29), материала мало: наши long 631–1154 s, топ-3 по 7–8 просм. (медиана 4); Shorts — единственный слой: три лучших 22 s (D5hupozl8Mg — 868 просм.), 22 s (zvpJfxoyN0k — 386), 26 s (NVjbnFMmw2U — 286). Конкуренты: cMh380F1rEk 118 s (439 258, новостной сюжет NBC), M7riTxqPE6s 1725 s (571 641, Breaking Points). Рекомендация: Shorts 20–26 s; long по регламенту 15–20 мин только после снятия паузы.
 
 ## Pacing
-Short 22 s: вопрос/цифра в первых 2 с → цитата документа → итог одной фразой (без вступлений). Long (BBC): личное признание с первых секунд, затем расшифровка документов.
+Shorts 22–26 s: цифра или вопрос в первой фразе → одна цитата документа → источник и дата на экране → без концовки-лозунга. Для long (после паузы): сцена из документа → что именно опубликовали → что осталось засекреченным.
 
 ## Hooks (first 10 s)
-- ЦИФРА-РЕЗУЛЬТАТ + ДАТА (zvpJfxoyN0k): «On November 18th, the House passed it 427 to one.» Пример: «The vote was 427 to 1 — and the one no vote came from…»
-- ВОПРОС ИЗ ДОКУМЕНТА (D5hupozl8Mg): «Journalist Don Oberdorfer reported Reagan asked: "Do you suppose they really believe that?"» Пример: «A CIA study asks one question the Politburo never expected: do they really fear us?»
-- ПЕРВОЕ ЛИЦО ЖЕРТВЫ (BBC IY7L60bvC7w, 2.6M): «For years I was known as a Jane Doe. And for years I was in the dark. Thousands of documents… have been released.» Пример: «My name was on a page the DOJ published. I found out from a stranger.»
+- ЦИФРЫ ГОЛОСОВАНИЯ/РЕШЕНИЯ ПЕРВОЙ ФРАЗОЙ: «On November 18th, the House passed it 427 to one.» (zvpJfxoyN0k). Пример: «The Senate passed it with no objection — not one.»
+- ВОПРОС ИЗ ДОКУМЕНТА: «Reagan asked: Do you suppose they really believe that?» (D5hupozl8Mg, 868). Пример: «The CIA wrote one line about it in 1983: 'Do they believe their own claims?'»
+- ЧЕГО В ФАЙЛЕ НЕТ: «CBS News said it did not find several things.» (NVjbnFMmw2U). Пример: «The 119-page index lists 34 files. Here are the three that are blank.» Только факты из официальных документов, источник и дата в кадре.
 
 ## Title formulas
-- [Число]: [событие по файлам] — «427 to 1: The Epstein Files Vote».
-- Вопрос из документа: «Reagan's Question: Do They Really Believe It?» (#Shorts).
-- Declassified/Exposing + имя: «Declassified: The Second Shooter in the JFK Case» (427k), «Exposing Jeffrey Epstein's Network» (2.65M). Пример: «What CBS Could Not Find in the Epstein Files».
+- ЦИФРА-СЧЁТ + событие: «427 to 1: The Epstein Files Vote» (386 просм.). Пример: «144 Pages: What the DOJ List Actually Says»
+- ВОПРОС ПЕРВОГО ЛИЦА: «Reagan's Question: Do They Really Believe It?» (868 — лучший). Пример: «The CIA's Question: Who Decided This File Was Safe?»
+- ЭКСПЕРТ + «НОВЫЕ ФАЙЛЫ»: «JFK Expert: New FILES DESTROY Lone Gunman Theory» (M7riTxqPE6s, 571 641) — у нас без громких вердиктов и не начинать с даты/кода/FILE, по правилу канала.
 
 ## Thumbnails
-- Лицо в экстремальном крупном плане, обрезанное по краю кадра, один глаз и слеза; тёмный грейн, лого вещателя и 2-строчная белая засечная подпись «Epstein's Model Trap» (IY7L60bvC7w, 2.65M).
-- Исторический кадр через рамку/проём: чёрные деревянные доски переднего плана, в просвете кортеж на Дили-плаза, без текста (2q0JmRSexQI, 427k) — ощущение «подсмотренного документа».
-- Для Shorts (наш лучший D5hupozl8Mg): белая плашка 2 строки «DO THEY / BELIEVE IT?» — вторая строка красным, под ней архивный портрет. Не больше 4 слов.
+- Крупное лицо эксперта слева + историческое цветное фото справа, одно слово «JFK» белыми заглавными посередине и красная плашка «BREAKTHROUGH» внизу (M7riTxqPE6s, 571 641). Нам: слово из документа вместо оценки.
+- Для Shorts: белая плашка с чёрным + красным текстом сверху — вопрос в 2–3 слова («DO THEY BELIEVE IT?»), под ней фото персоны из библиотеки/архива (D5hupozl8Mg).
+- Только реальные архивные кадры и документы, без AI-плашек и слов «AI»/«synthetic» (правило канала); красная плашка + один контрастный цвет.
 
 ## Avoid
-- Одна и та же раскладка thumb_bold на всех 5 последних обложках: нужна ротация 4 макетов (registry).
-- Стоковые кадры Капитолия/F-22 и повторные B-52: ≤20 с на выпуск, остальное — слушания и документы (registry).
+- Long-названия-перечисления («What's Actually Inside the Epstein Files? 119 Page…» — 7 просм.; «The CIA Listed Its Own Secrets…» — 7): победители называют одну личность/один вопрос (JFK, Reagan).
+- Формулировки-вердикты («DESTROY Lone Gunman Theory») нам нельзя: канал только по официальным документам, обязательный legal_review — вместо этого цифра и источник.
