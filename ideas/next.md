@@ -1,43 +1,46 @@
-# Ideas for today — 2026-12-12
+# Ideas for today — 2026-12-13
 
-Written automatically by the analytics dashboard. Verdict: Канал на паузе с 2026-11-28 (загрузок нет); последние Shorts: D5hupozl8Mg 867 (score 247,7 при медиане 3,5), остальные 0–386.
+Written automatically by the analytics dashboard. Verdict: Канал на паузе с 11-28 (последняя загрузка 11-28): лучший ролик — Short D5hupozl8Mg «Reagan's Question» 868 просмотров (score 248 при медиане 3,5); все лонги 1–7 просмотров.
 
-## 20261212-releasedinfull-1 · P1 · short
-**The Pentagon's Ninth UAP Release: A 'Basketball-Sized' Object Near Navy Jets #Shorts**
+## 20261213-releasedinfull-1 · P1 · short
+**The Pentagon's Ninth UAP Release: What the Official Minot AFB Email Actually Says #shorts**
 
-Why: Новость 5,5 ч (NewsNation) / 12,6 ч (War.gov — девятая публикация UAP-файлов); запрос «declassified» 1,08×.
-Evidence: —
+Why: Новости: NewsNation (8,6 ч) и KX News (9,1 ч) — в девятом релизе WAR.GOV/UFO email про заявленное крушение 1960-х у Minot AFB.
+Evidence: https://youtu.be/D5hupozl8Mg, https://youtu.be/32Ze8_ft-24
 
-## 20261212-releasedinfull-2 · P1 · short
-**A Smoke-Like Object Near a National Security Site: What the New UAP File Says #Shorts**
+## 20261213-releasedinfull-2 · P2 · long
+**Nine UAP Releases So Far: What the Official Files Say — and What They Don't**
 
-Why: Новость 3–10 ч (CBS, WTOV, KEYE: «smoke-like object near sensitive national security site»).
-Evidence: —
+Why: Девятый релиз Department of War опубликован 36,6 ч назад (WAR.GOV/UFO); обзор всех девяти — единственный лонг (последние три лонга 1 / 7 / 3).
+Evidence: https://youtu.be/ugj4Eft7zLY, https://youtu.be/rlo6txmRWJI
 
-## 20261211-releasedinfull-1 · P2 · long
-**JFK Files: What the Latest National Archives Release Actually Says**
+## 20261213-releasedinfull-3 · P2 · short
+**What Reagan Wrote in His Diary About the Soviets' Fear of Attack in 1983 #shorts**
 
-Why: Trends: «JFK files» 3,8× (пик 12-02); лонги канала 1–7 просм., канал на паузе — выпускать только при снятии паузы.
-Evidence: —
-
-## 20261210-releasedinfull-2 · P2 · short
-**Reagan's 1983 Diary: What He Wrote After the Able Archer War Scare #Shorts**
-
-Why: Аналог D5hupozl8Mg (867 просм., score 247,7) и k0N04sZNkTw (244).
+Why: D5hupozl8Mg «Reagan's Question» 868 просмотров (score 248) — Reagan-ракурс сильнее остальных.
 Evidence: https://youtu.be/D5hupozl8Mg, https://youtu.be/k0N04sZNkTw
 
-## 20261210-releasedinfull-1 · P3 · short
-**AARO Just Got a $4.9 Million Records Platform. What UAP Files Will Go Through It #Shorts**
+## 20261213-releasedinfull-4 · P3 · short
+**427 to 1: What Happened After the Epstein Files Vote #shorts**
 
-Why: Новость 12,7 ч (War.gov: система PURSUE для сообщений об UAP).
-Evidence: —
+Why: zvpJfxoyN0k «427 to 1: The Epstein Files Vote» 386 просмотров, score 110 — число + официальный документ.
+Evidence: https://youtu.be/zvpJfxoyN0k, https://youtu.be/NVjbnFMmw2U
+
+## 20261213-releasedinfull-5 · P3 · short
+**A U-2 Designer, a 'Flying Saucer' Report, and What the CIA Files Say #shorts**
+
+Why: Eu7QkJ4WTyU «The Man Who Designed the U-2 Saw a 'Flying Saucer'» 118 просмотров, score 33,7.
+Evidence: https://youtu.be/Eu7QkJ4WTyU, https://youtu.be/bV_sEVsYObQ
 
 ## What works on this channel now
-- D5hupozl8Mg «Reagan's Question: Do They Really Believe It?» — 867 просм.; zvpJfxoyN0k «427 to 1: The Epstein Files Vote» 386; NVjbnFMmw2U «What CBS Could Not Find in the Epstein Files» 286.
-- Паттерн: цитата из официального документа + конкретное число/голосование.
+- D5hupozl8Mg «Reagan's Question: Do They Really Believe It?» — 868 просмотров, score 248.
+- k0N04sZNkTw «Was the 1983 War Scare Real? The Skeptics' Case» 244 (69,7); zvpJfxoyN0k «427 to 1: The Epstein Files Vote» 386 (110): цифры + официальный источник.
+- NVjbnFMmw2U «What CBS Could Not Find in the Epstein Files» 286 (81,7).
 
 ## What does not work
-- Лонги PXyXx2IcSmc (1), ugj4Eft7zLY (7), bV_sEVsYObQ (3), j1VzKSKE6xs (1) — 1–7 просм.; формат без реальных кадров.
+- Лонги PXyXx2IcSmc 1, ugj4Eft7zLY 7, bV_sEVsYObQ 3 просмотра; медиана long 4.
+- Shorts про Epstein вечера/камер: SiXizb6GKE0 17, oYsPI3FOH_c 1 — скучные «почему камеры отключились» без документа.
+- Радарных данных по нише нет: последние 7 дней новых загрузок 0.
 
 ## Fix
-Не возобновлять лонги, пока нет реальных кадров; держать только Shorts с цитатами документов.
+Не запускать лонги до решения владельца: 3 из 3 ниже медианы, пауза с 11-28.
