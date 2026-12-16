@@ -1,43 +1,41 @@
-# Ideas for today — 2026-12-15
+# Ideas for today — 2026-12-16
 
-Written automatically by the analytics dashboard. Verdict: Канал на паузе с 11-28: Shorts-выбросы Reagan D5hupozl8Mg 868 просмотров (score 248 при медиане 3,5) и Epstein zvpJfxoyN0k 386, лонги 1 / 10 / 3 — по спросу «JFK files» spike 2,08.
+Written automatically by the analytics dashboard. Verdict: Канал на паузе с 11-28: Shorts-выбросы Reagan D5hupozl8Mg 868 просмотров (score 248 при медиане 3,5) и Epstein vote zvpJfxoyN0k 386, лонги 1 / 10 / 3; спрос растёт — Google Trends «FBI files» spike 3,08.
 
-## 20261215-releasedinfull-1 · P1 · short
-**The 9th Official UFO File Release: What the Documents Actually Say #Shorts**
+## 20261216-releasedinfull-1 · P1 · short
+**A Journalist Won a FOIA Claim for the FBI's 9/11 Photos. What the Court Ruled #Shorts**
 
-Why: Новость 12 ч: MilitarySpot «DoW Publishes 9th Release of UFO Files»; UFO-файлы у конкурентов: «Bigfoot/UFO Files» V R Facts (GLbS3uSu8Ic) 426 817.
-Evidence: https://youtu.be/GLbS3uSu8Ic
-
-## 20261215-releasedinfull-2 · P2 · short
-**A Newly Released File Mentions a 1960s Crash Recovery. What the Document Says #Shorts**
-
-Why: Новость 57 ч: NewsNation «US seized crashed UFO, alien body in mid-1960s: Newly released file»; Google Trends «UFO» 1,09.
+Why: Google Trends «FBI files» spike 3,08 (35,9 против базы 11,6; сегодня пик 100) и новость Courthouse News (22 ч): журналист выиграл FOIA-иск на фото ФБР по 9/11.
 Evidence: —
 
-## 20261215-releasedinfull-3 · P1 · short
+## 20261216-releasedinfull-2 · P1 · short
+**A Newly Released 2006 UFO Email to a White House Official: What the Document Says and What It Does Not #Shorts**
+
+Why: Новости ≤72 ч: NY Post (9 ч) о рассекреченном письме 2006 г., The Tab (9,5 ч) — новый файл; спрос «UFO» spike 1,05.
+Evidence: —
+
+## 20261215-releasedinfull-3 · P2 · short
 **What the Newly Released CIA Files Say About Oswald's 1963 Mexico City Trip #Shorts**
 
-Why: Прорывы по JFK: NBC Shorts «Report says CIA hid truth about JFK assassin» (cMh380F1rEk) — 439 693; Breaking Points (M7riTxqPE6s) — 576 669; Google Trends «JFK files» spike 2,08 (11,1 против 5,4).
+Why: Google Trends «JFK files» spike 1,62; конкурентные NBC News cMh380F1rEk (439 873) и Breaking Points M7riTxqPE6s (578 409).
 Evidence: https://youtu.be/cMh380F1rEk, https://youtu.be/M7riTxqPE6s
 
-## 20261215-releasedinfull-4 · P2 · short
-**The Bigfoot Files: What the Government Documents Show #Shorts**
-
-Why: Конкуренты «U.S. Government Releases 'The Bigfoot Files'» (8CYCyUz9kEk) — 233 877 и Weekly Terror (CgQqd3O6VD8) — 242 724 просмотра.
-Evidence: https://youtu.be/8CYCyUz9kEk, https://youtu.be/CgQqd3O6VD8
-
-## 20261215-releasedinfull-5 · P3 · short
+## 20261215-releasedinfull-5 · P2 · short
 **KGB Operation RYAN: Agents Were Told to Count the Lights in Government Buildings #Shorts**
 
-Why: Свой выброс D5hupozl8Mg «Reagan's Question» 868 (score 248) и k0N04sZNkTw 244 — та же тема Able Archer / 1983.
+Why: Собственные выбросы D5hupozl8Mg (868, score 248) и k0N04sZNkTw (244, 69,7) — тема Able Archer / RYAN подтверждена.
 Evidence: https://youtu.be/D5hupozl8Mg, https://youtu.be/k0N04sZNkTw
 
+## 20261215-releasedinfull-4 · P3 · short
+**The Bigfoot Files: What the Government Documents Show #Shorts**
+
+Why: Конкурентные Weekly Terror CgQqd3O6VD8 (244 770) и Internet Today 8CYCyUz9kEk (234 309) по выпущенным «Bigfoot files».
+Evidence: https://youtu.be/8CYCyUz9kEk, https://youtu.be/CgQqd3O6VD8
+
 ## What works on this channel now
-- D5hupozl8Mg «Reagan's Question: Do They Really Believe It?» — 868 просмотров, score 248; k0N04sZNkTw «Was the 1983 War Scare Real?» 244 (69,7): цитата президента из рассекреченного документа.
-- zvpJfxoyN0k «427 to 1: The Epstein Files Vote» 386 (110) и NVjbnFMmw2U «What CBS Could Not Find in the Epstein Files» 286 (81,7): новостная привязка + число.
-- Закономерность: один документ + одна цифра/цитата, ≤26 с.
+- Документ-вопрос в 22–26 с: D5hupozl8Mg «Reagan's Question» 868 (248), k0N04sZNkTw Able Archer 244 (69,7).
+- Epstein files как новость: zvpJfxoyN0k «427 to 1» 386 (110), NVjbnFMmw2U 286 (81,7).
 
 ## What does not work
-- Лонги: PXyXx2IcSmc «Able Archer 83» 1 (0,25), bV_sEVsYObQ 3 (0,75), j1VzKSKE6xs 1 (0,25) — ниже или у медианы 4.
-- Shorts без привязки к новости: Z538UsjWN5s 0, oYsPI3FOH_c 1, J_qLcKBblx8 4.
-- Shorts по Berlin Tunnel: s3RCZR6JEPo 8, GIQSibX8bLA 1, 4pxbbZVoOGs 3.
+- Лонги: PXyXx2IcSmc Able Archer 1 (0,25), j1VzKSKE6xs Epstein IG 1 (0,25), rlo6txmRWJI Black Triangle 2 (0,5).
+- Shorts без события-крючка: X_T4eTBITEE 2, J_qLcKBblx8 4, obirdE2FfRM 2.
