@@ -1,41 +1,46 @@
-# Ideas for today — 2026-12-16
+# Ideas for today — 2026-12-17
 
-Written automatically by the analytics dashboard. Verdict: Канал на паузе с 11-28: Shorts-выбросы Reagan D5hupozl8Mg 868 просмотров (score 248 при медиане 3,5) и Epstein vote zvpJfxoyN0k 386, лонги 1 / 10 / 3; спрос растёт — Google Trends «FBI files» spike 3,08.
+Written automatically by the analytics dashboard. Verdict: Канал не публикует ~3 недели (за 7 дней 0 загрузок), медиана Shorts 3,5 просмотра; единственный выброс D5hupozl8Mg «Reagan's Question» — 868 (score 248).
 
-## 20261216-releasedinfull-1 · P1 · short
-**A Journalist Won a FOIA Claim for the FBI's 9/11 Photos. What the Court Ruled #Shorts**
+## 20261217-releasedinfull-1 · P1 · short
+**The Air Force Wrote Up a 1954 Indiana UFO Encounter. The Report Was Just Declassified #Shorts**
 
-Why: Google Trends «FBI files» spike 3,08 (35,9 против базы 11,6; сегодня пик 100) и новость Courthouse News (22 ч): журналист выиграл FOIA-иск на фото ФБР по 9/11.
+Why: Новость ≤3 дней: IndyStar/Yahoo «Declassified government files show unexplained Indiana UFO encounter»; Trends «UFO» 25,4.
 Evidence: —
 
-## 20261216-releasedinfull-2 · P1 · short
-**A Newly Released 2006 UFO Email to a White House Official: What the Document Says and What It Does Not #Shorts**
+## 20261217-releasedinfull-2 · P1 · short
+**The Pentagon's Released 1952 UFO Wave File: What the Document Says and Does Not Say #Shorts**
 
-Why: Новости ≤72 ч: NY Post (9 ч) о рассекреченном письме 2006 г., The Tab (9,5 ч) — новый файл; спрос «UFO» spike 1,05.
+Why: Новость ≤3 дней: EarthSky «Pentagon UAP files part 9: 1952 flying saucer wave»; Trends «FBI files» 3,43, «JFK files» 1,39.
 Evidence: —
 
 ## 20261215-releasedinfull-3 · P2 · short
 **What the Newly Released CIA Files Say About Oswald's 1963 Mexico City Trip #Shorts**
 
-Why: Google Trends «JFK files» spike 1,62; конкурентные NBC News cMh380F1rEk (439 873) и Breaking Points M7riTxqPE6s (578 409).
+Why: Спрос на JFK-файлы: Trends «JFK files» 1,39; конкуренты NBC News (cMh380F1rEk, 440 072) и Breaking Points (M7riTxqPE6s, 580 407).
 Evidence: https://youtu.be/cMh380F1rEk, https://youtu.be/M7riTxqPE6s
 
 ## 20261215-releasedinfull-5 · P2 · short
 **KGB Operation RYAN: Agents Were Told to Count the Lights in Government Buildings #Shorts**
 
-Why: Собственные выбросы D5hupozl8Mg (868, score 248) и k0N04sZNkTw (244, 69,7) — тема Able Archer / RYAN подтверждена.
+Why: Лучший own-Short D5hupozl8Mg (868, score 248) и k0N04sZNkTw (244, 70) — холодная война по документам.
 Evidence: https://youtu.be/D5hupozl8Mg, https://youtu.be/k0N04sZNkTw
 
-## 20261215-releasedinfull-4 · P3 · short
-**The Bigfoot Files: What the Government Documents Show #Shorts**
+## 20261216-releasedinfull-1 · P3 · short
+**A Journalist Won a FOIA Claim for the FBI's 9/11 Photos. What the Court Ruled #Shorts**
 
-Why: Конкурентные Weekly Terror CgQqd3O6VD8 (244 770) и Internet Today 8CYCyUz9kEk (234 309) по выпущенным «Bigfoot files».
-Evidence: https://youtu.be/8CYCyUz9kEk, https://youtu.be/CgQqd3O6VD8
+Why: Спрос по FBI-файлам: Trends «FBI files» 3,43 (сегодня 99 из 100).
+Evidence: —
 
 ## What works on this channel now
-- Документ-вопрос в 22–26 с: D5hupozl8Mg «Reagan's Question» 868 (248), k0N04sZNkTw Able Archer 244 (69,7).
-- Epstein files как новость: zvpJfxoyN0k «427 to 1» 386 (110), NVjbnFMmw2U 286 (81,7).
+- D5hupozl8Mg «Reagan's Question: Do They Really Believe It?» 868 просмотров (score 248) — холодная война по открытому документу.
+- Epstein Files Vote zvpJfxoyN0k 386 (110) и «What CBS Could Not Find» NVjbnFMmw2U 286 (82) — новость + документ.
+- Паттерн: Short ≤30 с по свежему релизу выигрывает у архивного пересказа.
 
 ## What does not work
-- Лонги: PXyXx2IcSmc Able Archer 1 (0,25), j1VzKSKE6xs Epstein IG 1 (0,25), rlo6txmRWJI Black Triangle 2 (0,5).
-- Shorts без события-крючка: X_T4eTBITEE 2, J_qLcKBblx8 4, obirdE2FfRM 2.
+- Лонги: Able Archer PXyXx2IcSmc 1, U-2 bV_sEVsYObQ 3, Epstein ugj4Eft7zLY 10.
+- Архивные эпизоды без новости: «Berlin Tunnel» s3RCZR6JEPo 8, «Operation Mongoose» _jgy8QKz4p4 3.
+- YouTube-дистрибуция ≈ 0 (медиана 3 просмотра), 3 подписчика.
+
+## Fix
+Решить судьбу канала: возобновить Shorts по свежим релизам или заморозить окончательно.
