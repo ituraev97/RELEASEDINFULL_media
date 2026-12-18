@@ -1,46 +1,42 @@
-# Ideas for today — 2026-12-17
+# Ideas for today — 2026-12-18
 
-Written automatically by the analytics dashboard. Verdict: Канал не публикует ~3 недели (за 7 дней 0 загрузок), медиана Shorts 3,5 просмотра; единственный выброс D5hupozl8Mg «Reagan's Question» — 868 (score 248).
+Written automatically by the analytics dashboard. Verdict: Канал не публикует с 11-28 (0 загрузок за 7 дней, медиана Shorts 3,5), выброс D5hupozl8Mg «Reagan's Question» — 868 (score 248); Trends «Epstein files» ×7,84 и «FBI files» ×4,83 — спрос растёт.
+
+## 20261218-releasedinfull-1 · P1 · short
+**The Epstein Files: How Many Pages Were Released, How Many Are Black, and What the DOJ Says #Shorts**
+
+Why: Trends «Epstein files» ×7,84 (7 дн 32,3 против 4,1, пик 12-17); zvpJfxoyN0k «427 to 1» — 386 (110 к медиане), BIwlJ4nxcGg — 97.
+Evidence: https://youtu.be/zvpJfxoyN0k, https://youtu.be/NVjbnFMmw2U, https://youtu.be/BIwlJ4nxcGg
 
 ## 20261217-releasedinfull-1 · P1 · short
 **The Air Force Wrote Up a 1954 Indiana UFO Encounter. The Report Was Just Declassified #Shorts**
 
-Why: Новость ≤3 дней: IndyStar/Yahoo «Declassified government files show unexplained Indiana UFO encounter»; Trends «UFO» 25,4.
-Evidence: —
-
-## 20261217-releasedinfull-2 · P1 · short
-**The Pentagon's Released 1952 UFO Wave File: What the Document Says and Does Not Say #Shorts**
-
-Why: Новость ≤3 дней: EarthSky «Pentagon UAP files part 9: 1952 flying saucer wave»; Trends «FBI files» 3,43, «JFK files» 1,39.
-Evidence: —
-
-## 20261215-releasedinfull-3 · P2 · short
-**What the Newly Released CIA Files Say About Oswald's 1963 Mexico City Trip #Shorts**
-
-Why: Спрос на JFK-файлы: Trends «JFK files» 1,39; конкуренты NBC News (cMh380F1rEk, 440 072) и Breaking Points (M7riTxqPE6s, 580 407).
-Evidence: https://youtu.be/cMh380F1rEk, https://youtu.be/M7riTxqPE6s
+Why: Новость 34 ч (IndyStar): рассекреченный отчёт 1954 года про Индиану; формат «документ + дата» — D5hupozl8Mg 868.
+Evidence: https://youtu.be/D5hupozl8Mg
 
 ## 20261215-releasedinfull-5 · P2 · short
 **KGB Operation RYAN: Agents Were Told to Count the Lights in Government Buildings #Shorts**
 
-Why: Лучший own-Short D5hupozl8Mg (868, score 248) и k0N04sZNkTw (244, 70) — холодная война по документам.
+Why: Тема Able Archer/Operation RYAN: D5hupozl8Mg — 868, k0N04sZNkTw — 244 (лучшая серия канала).
 Evidence: https://youtu.be/D5hupozl8Mg, https://youtu.be/k0N04sZNkTw
 
-## 20261216-releasedinfull-1 · P3 · short
+## 20261216-releasedinfull-1 · P2 · short
 **A Journalist Won a FOIA Claim for the FBI's 9/11 Photos. What the Court Ruled #Shorts**
 
-Why: Спрос по FBI-файлам: Trends «FBI files» 3,43 (сегодня 99 из 100).
-Evidence: —
+Why: Trends «FBI files» ×4,83 (7 дн 48,6 против 10,1); FOIA-решения — официальный документ.
+Evidence: https://youtu.be/zvpJfxoyN0k
+
+## 20261217-releasedinfull-2 · P3 · short
+**The Pentagon's Released 1952 UFO Wave File: What the Document Says and Does Not Say #Shorts**
+
+Why: Файл UFO-волны 1952 — D5hupozl8Mg-стиль «документ + цитата»; UFO в Trends держится на 1,03.
+Evidence: https://youtu.be/D5hupozl8Mg
 
 ## What works on this channel now
-- D5hupozl8Mg «Reagan's Question: Do They Really Believe It?» 868 просмотров (score 248) — холодная война по открытому документу.
-- Epstein Files Vote zvpJfxoyN0k 386 (110) и «What CBS Could Not Find» NVjbnFMmw2U 286 (82) — новость + документ.
-- Паттерн: Short ≤30 с по свежему релизу выигрывает у архивного пересказа.
+- D5hupozl8Mg «Reagan's Question: Do They Really Believe It?» — 868 (score 248): сцена из рассекреченного 1983 года.
+- zvpJfxoyN0k «427 to 1: The Epstein Files Vote» — 386 (110) и NVjbnFMmw2U «What CBS Could Not Find in the Epstein Files» — 286 (81): факт из официального документа/голосования.
+- k0N04sZNkTw «Was the 1983 War Scare Real?» — 244 (69,7): Able Archer-тема.
 
 ## What does not work
-- Лонги: Able Archer PXyXx2IcSmc 1, U-2 bV_sEVsYObQ 3, Epstein ugj4Eft7zLY 10.
-- Архивные эпизоды без новости: «Berlin Tunnel» s3RCZR6JEPo 8, «Operation Mongoose» _jgy8QKz4p4 3.
-- YouTube-дистрибуция ≈ 0 (медиана 3 просмотра), 3 подписчика.
-
-## Fix
-Решить судьбу канала: возобновить Shorts по свежим релизам или заморозить окончательно.
+- Лонги 1–10 просмотров: PXyXx2IcSmc «Able Archer 83» — 1, j1VzKSKE6xs «Inspector General … Epstein died» — 1.
+- Shorts без события: oYsPI3FOH_c — 1, J_qLcKBblx8 — 4, Z538UsjWN5s — 0.
