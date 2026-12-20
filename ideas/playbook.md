@@ -3,26 +3,26 @@
 Written by the analytics dashboard from the best competitor and own videos (hooks, titles, thumbnails, retention). Follow it unless it conflicts with this channel's rules.
 
 ## Length
-Канал на паузе (2026-11-29), материала мало: наши long 631–1154 s, топ-3 по 7–8 просм. (медиана 4); Shorts — единственный слой: три лучших 22 s (D5hupozl8Mg — 868 просм.), 22 s (zvpJfxoyN0k — 386), 26 s (NVjbnFMmw2U — 286). Конкуренты: cMh380F1rEk 118 s (439 258, новостной сюжет NBC), M7riTxqPE6s 1725 s (571 641, Breaking Points). Рекомендация: Shorts 20–26 s; long по регламенту 15–20 мин только после снятия паузы.
+Канал на паузе владельца с 2026-11-29 — рекомендации на случай возобновления. Long 15–20 мин по реестру; из данных: у конкурентов 1725 с (M7riTxqPE6s, 584 тыс.) и документалка 12615 с (-ckvD0-R0mY, 678 тыс., подборка 50 секретов — не наш формат). Наших лонгов в источнике нет. Shorts 22–26 с: D5hupozl8Mg (22 с, 868 просм., score 248), zvpJfxoyN0k (22 с, 387), NVjbnFMmw2U (26 с, 286). Данных по удержанию нет.
 
 ## Pacing
-Shorts 22–26 s: цифра или вопрос в первой фразе → одна цитата документа → источник и дата на экране → без концовки-лозунга. Для long (после паузы): сцена из документа → что именно опубликовали → что осталось засекреченным.
+Short: документ-цитата в 0–3 с, одна цифра/счёт в середине, финал-вопрос без вывода; long: каждая глава = один документ на экране с цитатой и источником; никаких утверждений вне документов, перед публикацией legal_review.
 
 ## Hooks (first 10 s)
-- ЦИФРЫ ГОЛОСОВАНИЯ/РЕШЕНИЯ ПЕРВОЙ ФРАЗОЙ: «On November 18th, the House passed it 427 to one.» (zvpJfxoyN0k). Пример: «The Senate passed it with no objection — not one.»
-- ВОПРОС ИЗ ДОКУМЕНТА: «Reagan asked: Do you suppose they really believe that?» (D5hupozl8Mg, 868). Пример: «The CIA wrote one line about it in 1983: 'Do they believe their own claims?'»
-- ЧЕГО В ФАЙЛЕ НЕТ: «CBS News said it did not find several things.» (NVjbnFMmw2U). Пример: «The 119-page index lists 34 files. Here are the three that are blank.» Только факты из официальных документов, источник и дата в кадре.
+- ЦИТАТА ИЗ ОФИЦИАЛЬНОГО ДОКУМЕНТА + ВОПРОС (наш D5hupozl8Mg: «Reagan asked, Do you suppose they really believe that?»). Пример: «A 1983 memo asks one question. The answer was classified for 40 years.»
+- ЦИФРА ГОЛОСОВАНИЯ/ДОКУМЕНТА (наш zvpJfxoyN0k: «The House passed it 427 to one…»). Пример: «69 pages. One agency. Here’s what was missing.»
+- КТО ИЩЕТ/КТО НАШЁЛ (Banijay D9sINxRsYNE: «Britain's finest unit for forensic investigation is embarking on…»). Пример: «A review team opened the file and counted what was not there.»
 
 ## Title formulas
-- ЦИФРА-СЧЁТ + событие: «427 to 1: The Epstein Files Vote» (386 просм.). Пример: «144 Pages: What the DOJ List Actually Says»
-- ВОПРОС ПЕРВОГО ЛИЦА: «Reagan's Question: Do They Really Believe It?» (868 — лучший). Пример: «The CIA's Question: Who Decided This File Was Safe?»
-- ЭКСПЕРТ + «НОВЫЕ ФАЙЛЫ»: «JFK Expert: New FILES DESTROY Lone Gunman Theory» (M7riTxqPE6s, 571 641) — у нас без громких вердиктов и не начинать с даты/кода/FILE, по правилу канала.
+- ЦИФРЫ-СЧЁТ как заголовок (наш zvpJfxoyN0k): «427 to 1: The Epstein Files Vote». Формула: «[Счёт]: [Событие]» — но заголовок не начинать с даты/кода/FILE (правило владельца). Пример: «99 to 0: The Senate Vote Nobody Expected».
+- ВОПРОС ОТ ПЕРВОГО ЛИЦА ИЗ ДОКУМЕНТА (наш D5hupozl8Mg): «Reagan's Question: Do They Really Believe It?». Пример: «The Memo’s Question: Who Else Knew?»
+- НАЗВАНИЕ ЭКСПЕРТА/ФОРМАТА + ПРОРЫВ (конкурент Breaking Points M7riTxqPE6s: «JFK Expert: New FILES DESTROY Lone Gunman Theory») — формула «[Тема] Breakthrough» годится, но «DESTROY»-язык нам юридически не подходит; писать «What the New Files Say». Без слов «AI/synthetic».
 
 ## Thumbnails
-- Крупное лицо эксперта слева + историческое цветное фото справа, одно слово «JFK» белыми заглавными посередине и красная плашка «BREAKTHROUGH» внизу (M7riTxqPE6s, 571 641). Нам: слово из документа вместо оценки.
-- Для Shorts: белая плашка с чёрным + красным текстом сверху — вопрос в 2–3 слова («DO THEY BELIEVE IT?»), под ней фото персоны из библиотеки/архива (D5hupozl8Mg).
-- Только реальные архивные кадры и документы, без AI-плашек и слов «AI»/«synthetic» (правило канала); красная плашка + один контрастный цвет.
+- Лицо специалиста крупно на левой трети + 2–3 слова капсом снизу на тёмной плашке («A FACE FROM 1341», «FAMILY TRAGEDY» — Banijay) или человек + контур-карта страны («WHY ERITREA?» с Мао). Портреты только из PD/архивов.
+- Одно слово в чёрной рамке на жёлто-оранжевой мультяшной графике («DECLASSIFIED» у Infographics Show) — читаемо в миниатюре; для нас — стилизованный документ/здание вместо живого лица.
+- Наши Shorts-обложки сейчас тёмные кадры с мелкой верхней строкой («DO THEY BELIEVE IT?», «427 TO 1 ONE NO VOTE»): оставить цвет, но увеличить слово в 1.5–2 раза, один красный акцент — это уже работает на нашем D5hupozl8Mg (248 score).
 
 ## Avoid
-- Long-названия-перечисления («What's Actually Inside the Epstein Files? 119 Page…» — 7 просм.; «The CIA Listed Its Own Secrets…» — 7): победители называют одну личность/один вопрос (JFK, Reagan).
-- Формулировки-вердикты («DESTROY Lone Gunman Theory») нам нельзя: канал только по официальным документам, обязательный legal_review — вместо этого цифра и источник.
+- Прямые выводы о виновных или «DESTROY/EXPOSED»-тон конкурентов (M7riTxqPE6s) — канал юридически чувствителен: всё только по официальным документам.
+- Заголовки с кодом/датой/FILE и подпись «AI»: наши лучшие 3 Shorts начинаются со счёта или вопроса, а не с даты; правило владельца 2026-11-04 и 'Заголовок не начинается с даты/кода'.
