@@ -1,4 +1,4 @@
-# Ideas for today — 2026-12-21
+# Ideas for today — 2026-12-22
 
 Written automatically by the analytics dashboard. Verdict: Канал на паузе с 29.11 (последняя загрузка 28.11, 3 подписчика); Shorts собрали 0–869 просм. (D5hupozl8Mg 869, «Reagan's Question»), лонги 1–10 просм., а спрос растёт: Google Trends «Epstein files» 9.25×, «FBI files» 5.87×.
 
