@@ -1,30 +1,30 @@
-# Ideas for today — 2026-12-23
+# Ideas for today — 2026-12-24
 
-Written automatically by the analytics dashboard. Verdict: Канал на паузе с 29.11 (последняя загрузка 28.11, 3 подписчика); Shorts собрали 0–869 просм. (D5hupozl8Mg 869, «Reagan's Question»), лонги 1–10 просм., а спрос растёт: Google Trends «Epstein files» 9.25×, «FBI files» 5.87×.
+Written automatically by the analytics dashboard. Verdict: Канал на паузе с 28.11 (последняя загрузка 28.11); последние Shorts дали 869 (D5hupozl8Mg, score 217) на медиане 4, лонги 1–10 просм.
 
 ## 20261220-releasedinfull-3 · P1 · short
 **The Pentagon's New UAP Footage Batch: What the Released Files Say and Do Not Say**
 
-Why: Новость ≤72 ч: ABC News — Пентагон опубликовал рассекреченные файлы по НЛО (28 ч назад), nwitimes — рассекреченное дело об Индиане (8.8 ч); идея сохранена.
-Evidence: https://youtu.be/CgQqd3O6VD8, https://youtu.be/8CYCyUz9kEk
+Why: Новость 8.7 ч: ABC «Pentagon releases declassified UFO files from various federal agencies»; Trends «FBI files» 2.6×.
+Evidence: https://youtu.be/8CYCyUz9kEk
 
-## 20261221-releasedinfull-2 · P1 · short
-**The FBI's Bigfoot File: What Is Actually in the Released Pages**
+## 20261224-releasedinfull-2 · P1 · short
+**A Declassified U.S. Government File Says It Knows What's Inside the Ark of the Covenant: What It Actually Says #Shorts**
 
-Why: Конкуренты: Weekly Terror «The Bigfoot Files Are Real. Feds Just Released…» 251 тыс. просм., Internet Today 236 тыс.; Trends «FBI files» 5.87×.
-Evidence: https://youtu.be/CgQqd3O6VD8, https://youtu.be/8CYCyUz9kEk
-
-## 20261221-releasedinfull-3 · P2 · short
-**Declassified Files Describe an Unexplained Indiana UFO Encounter: What the Pages Say**
-
-Why: Новость 8.8 ч назад (nwitimes.com): рассекреченные файлы про необъяснённый случай в Индиане; тематика UFO+документы совпадает с рабочим форматом канала.
-Evidence: https://youtu.be/-ckvD0-R0mY
+Why: Новость 12 ч: Popular Mechanics «A Declassified U.S. Government File Claims to Know What's Inside the Ark of the Covenant».
+Evidence: https://youtu.be/zvpJfxoyN0k, https://youtu.be/D5hupozl8Mg
 
 ## 20261220-releasedinfull-2 · P2 · long
 **What the DOJ's Epstein Files Release Contains — and What It Still Redacts**
 
-Why: Trends «Epstein files» 9.25× от среднего за 3 месяца; наши Shorts по теме 286–387 просм. (в разы выше медианы 3.5); идея сохранена.
+Why: Trends «Epstein files» 4.76× (7-дн. vs 3-мес.) — спрос на документы растёт; прошлые Epstein-Shorts 97–387 просм.
 Evidence: https://youtu.be/zvpJfxoyN0k, https://youtu.be/NVjbnFMmw2U, https://youtu.be/ugj4Eft7zLY
+
+## 20261221-releasedinfull-2 · P3 · short
+**The FBI's Bigfoot File: What Is Actually in the Released Pages**
+
+Why: Конкуренты: Weekly Terror «The Bigfoot Files Are Real. Feds Just Released…» 251 тыс. просм., Internet Today 236 тыс.; Trends «FBI files» 5.87×.
+Evidence: https://youtu.be/8CYCyUz9kEk
 
 ## 20261219-releasedinfull-3 · P3 · short
 **What the CIA's Own Oswald File Says About His Mexico City Trip #Shorts**
@@ -33,9 +33,10 @@ Why: JFK-файлы у конкурентов: NBC News 440 тыс., Breaking Po
 Evidence: https://youtu.be/cMh380F1rEk, https://youtu.be/M7riTxqPE6s
 
 ## What works on this channel now
-- D5hupozl8Mg «Reagan's Question: Do They Really Believe It?» — 869 просм. (медиана 3.5), k0N04sZNkTw «Was the 1983 War Scare Real?» 244, zvpJfxoyN0k «427 to 1: The Epstein Files Vote» 387, NVjbnFMmw2U 286.
-- Паттерн: один вопрос/цифра из официального документа в заголовке Short (Рейган, голосование 427 к 1).
+- Shorts про Epstein files: zvpJfxoyN0k 387 (96.75), NVjbnFMmw2U 286 (71.5), BIwlJ4nxcGg 97 (24.25).
+- D5hupozl8Mg «Reagan's Question» 869 — цитата из документа.
+- Паттерн: короткий Short по свежему релизу документа; Google Trends «Epstein files» 4.76×, «FBI files» 2.6×.
 
 ## What does not work
-- Лонги: ugj4Eft7zLY «What's Actually Inside the Epstein Files?» 10 просм., остальные 1–8; PXyXx2IcSmc Able Archer 1.
-- Shorts без названного документа: oYsPI3FOH_c 1 просм., Z538UsjWN5s 0, dRSFl-nTV0E 2.
+- Лонги: PXyXx2IcSmc (Able Archer) 1, j1VzKSKE6xs 1, bV_sEVsYObQ 3 — ниже медианы 4.
+- Shorts про UFO/Skinwalker без свежего повода: hjAkcpqcLIk 17, Z538UsjWN5s 0.
