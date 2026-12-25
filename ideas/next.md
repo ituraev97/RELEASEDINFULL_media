@@ -1,42 +1,42 @@
-# Ideas for today — 2026-12-24
+# Ideas for today — 2026-12-25
 
-Written automatically by the analytics dashboard. Verdict: Канал на паузе с 28.11 (последняя загрузка 28.11); последние Shorts дали 869 (D5hupozl8Mg, score 217) на медиане 4, лонги 1–10 просм.
+Written automatically by the analytics dashboard. Verdict: Канал на паузе с 28.11: последняя загрузка 28.11, лучший Short D5hupozl8Mg 869 просм. (медиана Shorts 4), лонги 1–10 просм.; Trends: «Epstein files» 2.72×, «FBI files» 1.95×.
 
 ## 20261220-releasedinfull-3 · P1 · short
 **The Pentagon's New UAP Footage Batch: What the Released Files Say and Do Not Say**
 
-Why: Новость 8.7 ч: ABC «Pentagon releases declassified UFO files from various federal agencies»; Trends «FBI files» 2.6×.
-Evidence: https://youtu.be/8CYCyUz9kEk
+Why: ABC News, 14 ч назад: Pentagon releases declassified UFO files from various federal agencies.
+Evidence: —
 
-## 20261224-releasedinfull-2 · P1 · short
-**A Declassified U.S. Government File Says It Knows What's Inside the Ark of the Covenant: What It Actually Says #Shorts**
+## 20261225-releasedinfull-2 · P1 · short
+**What the DOJ Says It Redacted in the Epstein Files, and Why #Shorts**
 
-Why: Новость 12 ч: Popular Mechanics «A Declassified U.S. Government File Claims to Know What's Inside the Ark of the Covenant».
-Evidence: https://youtu.be/zvpJfxoyN0k, https://youtu.be/D5hupozl8Mg
+Why: Google Trends «Epstein files» 2.72× за 7 дн.; Epstein-Shorts 387 / 286 (выше медианы).
+Evidence: https://youtu.be/zvpJfxoyN0k, https://youtu.be/NVjbnFMmw2U
 
 ## 20261220-releasedinfull-2 · P2 · long
 **What the DOJ's Epstein Files Release Contains — and What It Still Redacts**
 
-Why: Trends «Epstein files» 4.76× (7-дн. vs 3-мес.) — спрос на документы растёт; прошлые Epstein-Shorts 97–387 просм.
-Evidence: https://youtu.be/zvpJfxoyN0k, https://youtu.be/NVjbnFMmw2U, https://youtu.be/ugj4Eft7zLY
+Why: Спрос по Trends 2.72× и FBI-ролик конкурента «The FBI Files» 46 693 просм., 9.5× (9c6gZbfuGOs); единственный лонг.
+Evidence: https://youtu.be/zvpJfxoyN0k, https://youtu.be/9c6gZbfuGOs
 
 ## 20261221-releasedinfull-2 · P3 · short
 **The FBI's Bigfoot File: What Is Actually in the Released Pages**
 
-Why: Конкуренты: Weekly Terror «The Bigfoot Files Are Real. Feds Just Released…» 251 тыс. просм., Internet Today 236 тыс.; Trends «FBI files» 5.87×.
-Evidence: https://youtu.be/8CYCyUz9kEk
+Why: FBI-файлы: «FBI files» 1.95× и 46 693 просм. у «The FBI Files» (9c6gZbfuGOs).
+Evidence: https://youtu.be/9c6gZbfuGOs
 
 ## 20261219-releasedinfull-3 · P3 · short
 **What the CIA's Own Oswald File Says About His Mexico City Trip #Shorts**
 
-Why: JFK-файлы у конкурентов: NBC News 440 тыс., Breaking Points 585 тыс. просм. за последние 3 недели (cMh380F1rEk, M7riTxqPE6s); идея сохранена.
-Evidence: https://youtu.be/cMh380F1rEk, https://youtu.be/M7riTxqPE6s
+Why: Тема «рассекреченные файлы» — основа канала; выброс 217× у Reagan-Short показывает, что на цитате из документа канал набирает.
+Evidence: https://youtu.be/D5hupozl8Mg
 
 ## What works on this channel now
-- Shorts про Epstein files: zvpJfxoyN0k 387 (96.75), NVjbnFMmw2U 286 (71.5), BIwlJ4nxcGg 97 (24.25).
-- D5hupozl8Mg «Reagan's Question» 869 — цитата из документа.
-- Паттерн: короткий Short по свежему релизу документа; Google Trends «Epstein files» 4.76×, «FBI files» 2.6×.
+- D5hupozl8Mg «Reagan's Question: Do They Really Believe It?» 869 просм. (score 217 к медиане 4) и k0N04sZNkTw «Was the 1983 War Scare Real?» 244.
+- zvpJfxoyN0k «427 to 1: The Epstein Files Vote» 387, NVjbnFMmw2U «What CBS Could Not Find in the Epstein Files» 286 — все выше медианы.
+- Паттерн: цитата/цифра из официального документа и вопрос.
 
 ## What does not work
-- Лонги: PXyXx2IcSmc (Able Archer) 1, j1VzKSKE6xs 1, bV_sEVsYObQ 3 — ниже медианы 4.
-- Shorts про UFO/Skinwalker без свежего повода: hjAkcpqcLIk 17, Z538UsjWN5s 0.
+- Лонги ugj4Eft7zLY (10), bV_sEVsYObQ (3), PXyXx2IcSmc (1) и 6oZslEa27To (5) — лонги не работают при медиане 4.
+- Z538UsjWN5s (0), dRSFl-nTV0E (2), oYsPI3FOH_c (1) — Shorts без цифры/цитаты на старте.
