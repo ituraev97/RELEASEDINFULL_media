@@ -1,41 +1,40 @@
-# Ideas for today — 2026-12-26
+# Ideas for today — 2026-12-27
 
-Written automatically by the analytics dashboard. Verdict: Канал на паузе с 29.11, YouTube-медиана 4 просм.; единственный выброс D5hupozl8Mg «Reagan's Question: Do They Really Believe It?» 869 (217×), Epstein-Shorts zvpJfxoyN0k 387 и NVjbnFMmw2U 286; лонги 1–10 (PXyXx2IcSmc 1, ugj4Eft7zLY 10); последняя загрузка 28.11.
-
-## 20261226-releasedinfull-1 · P1 · short
-**Congress Overrode a Veto on the Epstein Files. What the Law Requires #Shorts**
-
-Why: Google Trends США «doj epstein files» 1 000+: «Epstein scandal to continue in 2027 after Congress overrides Trump veto», «New law on Epstein files sparks fight between Democrats and DOJ»; Trends «Epstein files» 2.24× за 7 дней; наш Short zvpJfxoyN0k 387 (96×).
-Evidence: https://youtu.be/zvpJfxoyN0k, https://youtu.be/NVjbnFMmw2U
+Written automatically by the analytics dashboard. Verdict: 3 подписчика, ни одной загрузки с 28.11 (29 дней), медиана 4 просм.; единственный заметный ролик — D5hupozl8Mg «Reagan's Question» 869 просм.
 
 ## 20261226-releasedinfull-2 · P1 · short
 **A Declassified U.S. File Describes a UFO Over Korea's West Sea. What It Says #Shorts**
 
-Why: Chosun Ilbo (0.7 ч): «UFO Over West Sea Draws Attention in U.S. Declassified Files»; Trends «declassified» 1.04× к 3-мес. норме, «UFO» 0.86× — спрос ровный, ставка на свежесть.
-Evidence: https://youtu.be/D5hupozl8Mg
+Why: Новость ≤72 ч (Fox News/Chosun): в рассекреченных файлах Пентагона «star-shaped» аномалия над Жёлтым морем.
+Evidence: —
 
-## 20261225-releasedinfull-2 · P2 · short
-**What the DOJ Says It Redacted in the Epstein Files, and Why #Shorts**
+## 20261226-releasedinfull-1 · P1 · short
+**Congress Overrode a Veto on the Epstein Files. What the Law Requires #Shorts**
 
-Why: Google Trends «Epstein files» 2.72× за 7 дн.; Epstein-Shorts 387 / 286 (выше медианы).
+Why: Google Trends «Epstein files» spike 1.92; тема уже дала zvpJfxoyN0k 387 и NVjbnFMmw2U 286.
 Evidence: https://youtu.be/zvpJfxoyN0k, https://youtu.be/NVjbnFMmw2U
 
+## 20261227-releasedinfull-3 · P2 · short
+**Operation RYAN: The KGB Order to Watch for a NATO First Strike (Declassified) #Shorts**
+
+Why: Reagan/Able Archer — лучший ролик канала (D5hupozl8Mg 869).
+Evidence: https://youtu.be/D5hupozl8Mg, https://youtu.be/k0N04sZNkTw
+
+## 20261227-releasedinfull-4 · P2 · short
+**Nixon Library Opened More 1973 War Files: What the Records Show About Missed Warnings #Shorts**
+
+Why: Новость: «Nixon Library opens more 1973 war files as US records trace missed warnings» (Ahram Online).
+Evidence: —
+
 ## 20261221-releasedinfull-2 · P3 · short
-**The FBI's Bigfoot File: What Is Actually in the Released Pages**
+**The FBI's Bigfoot File: What Is Actually in the Released Pages #Shorts**
 
-Why: Internet Today «U.S. Government Releases 'The Bigfoot Files'» 236 941 просм. (26.11); Trends «FBI files» 1.48×.
-Evidence: https://youtu.be/8CYCyUz9kEk
-
-## 20261219-releasedinfull-3 · P3 · short
-**What the CIA's Own Oswald File Says About His Mexico City Trip #Shorts**
-
-Why: Тема «рассекреченные файлы» — основа канала; выброс 217× у Reagan-Short показывает, что на цитате из документа канал набирает.
-Evidence: https://youtu.be/D5hupozl8Mg
+Why: Google Trends «FBI files» spike 1.47.
+Evidence: —
 
 ## What works on this channel now
-- Цитата из официального документа: D5hupozl8Mg 869 (score 217), k0N04sZNkTw 244 (61×).
-- Epstein-Shorts: zvpJfxoyN0k «427 to 1: The Epstein Files Vote» 387 (96×), NVjbnFMmw2U 286.
+- D5hupozl8Mg «Reagan's Question: Do They Really Believe It?» — 869 просм.; k0N04sZNkTw «Was the 1983 War Scare Real?» — 244.
+- zvpJfxoyN0k «427 to 1: The Epstein Files Vote» — 387; NVjbnFMmw2U «What CBS Could Not Find in the Epstein Files» — 286. Паттерн: холодная война и Epstein с цифрой. (Score завышен из-за медианы 4.)
 
 ## What does not work
-- Лонги: PXyXx2IcSmc «Able Archer 83» 1, ugj4Eft7zLY 10 — дистрибуция ≈0.
-- BIwlJ4nxcGg «255 Pages: All Black» 97 и oKLpZawWXFE KGB 48 — ниже Epstein-голосования.
+- Лонги: PXyXx2IcSmc 1, ugj4Eft7zLY 10, bV_sEVsYObQ 3, j1VzKSKE6xs 1; Shorts по тюрьме Epstein (SiXizb6GKE0 17, oYsPI3FOH_c 1).
