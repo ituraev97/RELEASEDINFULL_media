@@ -1,42 +1,42 @@
-# Ideas for today — 2026-12-28
+# Ideas for today — 2026-12-29
 
-Written automatically by the analytics dashboard. Verdict: 3 подписчика, 0 загрузок с 28.11 (30 дней), медиана 4 просм.; единственные заметные — D5hupozl8Mg «Reagan's Question» 869 и zvpJfxoyN0k «427 to 1: The Epstein Files Vote» 387.
+Written automatically by the analytics dashboard. Verdict: 3 подписчика, загрузок нет с 28.11 (данные yt.json), медиана 4 просм.; заметны только D5hupozl8Mg «Reagan's Question» 869 и zvpJfxoyN0k «427 to 1: The Epstein Files Vote» 387.
 
-## 20261226-releasedinfull-2 · P1 · short
-**A Declassified U.S. File Describes a UFO Over Korea's West Sea. What It Says #Shorts**
+## 20261229-releasedinfull-1 · P1 · short
+**A JFK Files Report Recommends Rebuking the CIA for Concealed Oswald Intelligence #Shorts**
 
-Why: Новость ≤72 ч (Fox News/Chosun, 48 ч): в рассекреченных файлах Пентагона «star-shaped» аномалия над Жёлтым морем; Fox: «Pentagon's biggest 2026 UFO file releases» (62 ч).
+Why: Новость 6.8 ч назад (Military.com «JFK Files Report Recommends Rebuke of CIA Over Concealed Oswald Intelligence, Missing Records»); официальный документ.
 Evidence: —
+
+## 20261229-releasedinfull-2 · P2 · short
+**Jack Ruby Told the Warren Commission 'I Can't Tell It Here.' What the Transcript Says #Shorts**
+
+Why: Radar: The Unknown Archive «Why Did Jack Ruby Shoot Oswald, Then Say "I Can't Tell It Here"?» — 320 просм. за 52 ч, outlier 5.55.
+Evidence: https://youtu.be/NIDlRdLNKn8
 
 ## 20261228-releasedinfull-2 · P1 · short
-**France Told Britain Some UFOs 'Were Not the Result of Human Technology': What the Declassified Files Show #Shorts**
+**France Told Britain Some UFOs 'Were Not the Result of Human Technology': What the Declassified File Says #Shorts**
 
-Why: Свежая новость 6.6 ч (International Business Times UK, The Times): французские военные сообщили Британии, что часть НЛО не результат человеческой технологии — по рассекреченным файлам.
+Why: Новость 30.6 ч назад (International Business Times UK: «French Military Told Britain Some UFOs Were Not the Result of Human Technology»).
 Evidence: —
 
-## 20261226-releasedinfull-1 · P2 · short
+## 20261226-releasedinfull-2 · P2 · short
+**A Declassified U.S. File Describes a UFO Over Korea's West Sea. What It Says #Shorts**
+
+Why: Новости 48–72 ч назад (Pentagon UAP: «star-shaped» объект над Жёлтым морем, 매일경제, 뉴스1) — крайний срок для актуальности.
+Evidence: —
+
+## 20261226-releasedinfull-1 · P3 · short
 **Congress Overrode a Veto on the Epstein Files. What the Law Requires #Shorts**
 
-Why: Google Trends «Epstein files» spike 1.79 (11.6 против 6.5); тема дала zvpJfxoyN0k 387 и NVjbnFMmw2U 286.
+Why: Google Trends: «Epstein files» spike 2.01 (12.9 против 6.4 за 90 дней); наш Short zvpJfxoyN0k «427 to 1: The Epstein Files Vote» 387.
 Evidence: https://youtu.be/zvpJfxoyN0k, https://youtu.be/NVjbnFMmw2U
 
-## 20261227-releasedinfull-3 · P2 · short
-**Operation RYAN: The KGB Order to Watch for a NATO First Strike (Declassified) #Shorts**
-
-Why: Reagan / Able Archer — лучший ролик канала (D5hupozl8Mg 869) и k0N04sZNkTw 244.
-Evidence: https://youtu.be/D5hupozl8Mg, https://youtu.be/k0N04sZNkTw
-
-## 20261227-releasedinfull-4 · P3 · short
-**Nixon Library Opened More 1973 War Files: What the Records Show About Missed Warnings #Shorts**
-
-Why: Новость: «Nixon Library opens more 1973 war files as US records trace missed warnings» (Ahram Online).
-Evidence: —
-
 ## What works on this channel now
-- D5hupozl8Mg «Reagan's Question: Do They Really Believe It?» 869 просм. — вопрос + документ + имя.
-- zvpJfxoyN0k «427 to 1: The Epstein Files Vote» 387 и NVjbnFMmw2U «What CBS Could Not Find in the Epstein Files» 286 — тема Epstein files (Trends spike 1.79 сейчас).
-- k0N04sZNkTw «Was the 1983 War Scare Real? The Skeptics' Case» 244.
+- D5hupozl8Mg «Reagan's Question: Do They Really Believe It?» 869 (score 217) — цитата первого лица + вопрос.
+- Epstein-Shorts zvpJfxoyN0k 387 (96.8), NVjbnFMmw2U 286 (71.5), Google Trends «Epstein files» spike 2.01 (12.9 vs 6.4).
+- Был спрос на UFO/1983: k0N04sZNkTw 244 (61).
 
 ## What does not work
-- Лонги 1–10 просм. (PXyXx2IcSmc 1, ugj4Eft7zLY 10, bV_sEVsYObQ 3).
-- Ролики про тюремное видео Epstein: oYsPI3FOH_c 1, j1VzKSKE6xs 1, SiXizb6GKE0 17; UFO-треугольник rlo6txmRWJI 2.
+- Лонги 1–10 просмотров (PXyXx2IcSmc 1, j1VzKSKE6xs 1, ugj4Eft7zLY 10).
+- Shorts про технические детали файла: Z538UsjWN5s 0, dRSFl-nTV0E 2.
