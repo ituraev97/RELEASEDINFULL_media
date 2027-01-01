@@ -1,40 +1,42 @@
-# Ideas for today — 2026-12-31
+# Ideas for today — 2027-01-01
 
-Written automatically by the analytics dashboard. Verdict: Канал на паузе (29.11), загрузок нет с 28.11; 7-дневная статистика пуста, лучший ролик перед паузой — D5hupozl8Mg (Reagan, 869 просм.) при медиане 4.
+Written automatically by the analytics dashboard. Verdict: Канал на паузе с 29.11, загрузок нет с 28.11; за 7 дней 0 просм., лучший ролик до паузы — D5hupozl8Mg «Reagan's Question» 869 просм. (медиана Shorts 4).
+
+## 20270101-releasedinfull-1 · P1 · short
+**Epstein Files: What the Official Documents Show, and What Is Still Redacted #Shorts**
+
+Why: Google Trends: «Epstein files» — 12.6 против 6.6 за 3 мес. (spike 1.9); свои Epstein-Shorts дали 387 (zvpJfxoyN0k) и 286 (NVjbnFMmw2U) при медиане 4.
+Evidence: https://youtu.be/zvpJfxoyN0k, https://youtu.be/NVjbnFMmw2U
 
 ## 20261230-releasedinfull-1 · P1 · short
 **A Government Portal Now Takes UFO Reports: What PURSUE Is #Shorts**
 
-Why: Новость ≤72 ч: war.gov (42.8 ч) «Presidential Unsealing and Reporting System for UAP Encounters (PURSUE)»; Google Trends «UFO» 0.91 — спрос стабильный.
+Why: Новость Department of War (.gov, 66.8 ч): PURSUE — портал для сообщений об НЛО; первоисточник — официальный текст.
 Evidence: —
 
-## 20261229-releasedinfull-1 · P1 · short
+## 20270101-releasedinfull-3 · P2 · short
+**Nine Official UAP Releases in 2026: What the Documents Say #Shorts**
+
+Why: Новость IBT UK (9 ч): после девяти рассекреченных UAP-релизов в 2026 ожидают проверки «миллионы» файлов; The Sun (5.6 ч) — топ-9 рассекреченных видео.
+Evidence: —
+
+## 20261229-releasedinfull-1 · P2 · short
 **A JFK Files Report Recommends Rebuking the CIA for Concealed Oswald Intelligence #Shorts**
 
-Why: Новость ≤72 ч: Military.com (54.8 ч) «JFK Files Report Recommends Rebuke of CIA Over Concealed Oswald Intelligence, Missing Records».
+Why: Идея с прошлых прогонов (отчёт по JFK Files о сокрытии данных по Освальду); в сегодняшних новостях ≤72 ч подтверждения нет — проверить первоисточник перед записью; формулировки «the report says».
 Evidence: —
 
-## 20261231-releasedinfull-3 · P2 · short
-**The Pentagon Released UFO Files From Several Agencies: What the Documents Show #Shorts**
+## 20270101-releasedinfull-5 · P3 · short
+**The KGB Ordered Agents to Watch for a NATO First Strike. The Document Exists #Shorts**
 
-Why: Новость ≤72 ч: ABC News (49.9 ч) «Pentagon releases declassified UFO files from various federal agencies».
-Evidence: —
-
-## 20261227-releasedinfull-3 · P2 · short
-**Operation RYAN: The KGB Order to Watch for a NATO First Strike (Declassified) #Shorts**
-
-Why: Свой рычаг: Able Archer-Short D5hupozl8Mg 869 и k0N04sZNkTw 244 — лучшие просмотры канала; тема продолжает серию.
+Why: Свои лучшие ролики канала: D5hupozl8Mg 869 просм. (217 от медианы) и k0N04sZNkTw 244 про Able Archer 83; прошлый вариант с «Operation» нарушал правило заголовков.
 Evidence: https://youtu.be/D5hupozl8Mg, https://youtu.be/k0N04sZNkTw
 
-## 20261229-releasedinfull-2 · P3 · short
-**Jack Ruby Told the Warren Commission 'I Can't Tell It Here.' What the Transcript Says #Shorts**
-
-Why: Тематическая пара к свежей новости об отчёте по JFK-файлам; цитата из публичного стенограммы — формат рабочих Shorts канала (D5hupozl8Mg).
-Evidence: https://youtu.be/D5hupozl8Mg
-
 ## What works on this channel now
-- D5hupozl8Mg «Reagan's Question: Do They Really Believe It?» 869 просм., zvpJfxoyN0k «427 to 1: The Epstein Files Vote» 387, k0N04sZNkTw Able Archer 244: официальный документ + вопрос.
-- Паттерн: конкретная цифра/цитата из официальной публикации, до 30 с.
+- Shorts по Epstein files до паузы: zvpJfxoyN0k «427 to 1: The Epstein Files Vote» 387, NVjbnFMmw2U 286, BIwlJ4nxcGg 97 — при медиане 4.
+- D5hupozl8Mg «Reagan's Question: Do They Really Believe It?» — 869 просм.; k0N04sZNkTw (Able Archer 83) 244.
+- Паттерн: одна строка официального документа в заголовке или «N to 1» цифра.
 
 ## What does not work
-- Длинные видео: PXyXx2IcSmc 1, j1VzKSKE6xs 1, rlo6txmRWJI 2 просм.; Epstein-серия в Shorts: oYsPI3FOH_c 1, mZDRXLxgivI 3, X_T4eTBITEE 2.
+- Лонги: PXyXx2IcSmc 1, j1VzKSKE6xs 1, rlo6txmRWJI 2 — нулевое распределение; owner: «YouTube distribution near zero».
+- Shorts без цифры: oYsPI3FOH_c 1, Z538UsjWN5s 0, mZDRXLxgivI 3.
